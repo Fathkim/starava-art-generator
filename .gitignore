@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Cache
+cache/
+.cache/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Editor
+.idea/

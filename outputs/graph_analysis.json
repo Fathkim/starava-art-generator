@@ -1,0 +1,59 @@
+{
+    "total_nodes": 3179,
+    "total_edges": 8240,
+    "total_components": 1,
+    "largest_component_nodes": 3179,
+    "largest_component_edges": 4132,
+    "sample_nodes": [
+        {
+            "node_id": "25432860",
+            "latitude": -6.9157488,
+            "longitude": 107.6299627
+        },
+        {
+            "node_id": "25432923",
+            "latitude": -6.9185784,
+            "longitude": 107.6314478
+        },
+        {
+            "node_id": "25433359",
+            "latitude": -6.907378,
+            "longitude": 107.6115775
+        },
+        {
+            "node_id": "25433457",
+            "latitude": -6.9152856,
+            "longitude": 107.6155852
+        },
+        {
+            "node_id": "25433463",
+            "latitude": -6.9159304,
+            "longitude": 107.6183708
+        },
+        {
+            "node_id": "25433599",
+            "latitude": -6.9068089,
+            "longitude": 107.6093359
+        },
+        {
+            "node_id": "25434483",
+            "latitude": -6.9044925,
+            "longitude": 107.6081018
+        },
+        {
+            "node_id": "25434520",
+            "latitude": -6.9053818,
+            "longitude": 107.6135246
+        },
+        {
+            "node_id": "25435152",
+            "latitude": -6.917074,
+            "longitude": 107.6307277
+        },
+        {
+            "node_id": "25435161",
+            "latitude": -6.9214586,
+            "longitude": 107.6254974
+        }
+    ]
+}

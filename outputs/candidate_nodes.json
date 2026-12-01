@@ -1,0 +1,3134 @@
+[
+    {
+        "point_index": 0,
+        "target_x": 0.7847847847847848,
+        "target_y": 0.2534031413612565,
+        "target_latitude": -6.910844574554974,
+        "target_longitude": 107.62683877127127,
+        "candidates": [
+            {
+                "node_id": "11730179483",
+                "distance_meters": 19.97415264782027
+            },
+            {
+                "node_id": "11730179482",
+                "distance_meters": 21.935331078651828
+            },
+            {
+                "node_id": "11727886589",
+                "distance_meters": 26.737759035756024
+            },
+            {
+                "node_id": "10171865537",
+                "distance_meters": 32.76416455761986
+            },
+            {
+                "node_id": "5238376680",
+                "distance_meters": 33.80277749331733
+            }
+        ]
+    },
+    {
+        "point_index": 1,
+        "target_x": 0.7547547547547547,
+        "target_y": 0.25759162303664923,
+        "target_latitude": -6.9109575278534034,
+        "target_longitude": 107.62602322772773,
+        "candidates": [
+            {
+                "node_id": "5391666936",
+                "distance_meters": 46.99208910692892
+            },
+            {
+                "node_id": "1849971987",
+                "distance_meters": 51.11707519922084
+            },
+            {
+                "node_id": "2041524716",
+                "distance_meters": 73.04395686183167
+            },
+            {
+                "node_id": "5238376684",
+                "distance_meters": 74.62751471812008
+            },
+            {
+                "node_id": "5238376680",
+                "distance_meters": 77.31489448829235
+            }
+        ]
+    },
+    {
+        "point_index": 2,
+        "target_x": 0.7387387387387387,
+        "target_y": 0.2617801047120419,
+        "target_latitude": -6.911070481151833,
+        "target_longitude": 107.62558827117117,
+        "candidates": [
+            {
+                "node_id": "5391666936",
+                "distance_meters": 40.40790594260132
+            },
+            {
+                "node_id": "11779895555",
+                "distance_meters": 45.41808132410465
+            },
+            {
+                "node_id": "4121100773",
+                "distance_meters": 54.88194374677442
+            },
+            {
+                "node_id": "1849971987",
+                "distance_meters": 72.40850387487404
+            },
+            {
+                "node_id": "5391666933",
+                "distance_meters": 84.94641257340884
+            }
+        ]
+    },
+    {
+        "point_index": 3,
+        "target_x": 0.7267267267267268,
+        "target_y": 0.26596858638743454,
+        "target_latitude": -6.911183434450262,
+        "target_longitude": 107.62526205375376,
+        "candidates": [
+            {
+                "node_id": "4121100773",
+                "distance_meters": 16.799374449091168
+            },
+            {
+                "node_id": "11779895555",
+                "distance_meters": 27.378151734302225
+            },
+            {
+                "node_id": "4121100770",
+                "distance_meters": 66.39102822980425
+            },
+            {
+                "node_id": "5391666936",
+                "distance_meters": 68.91886952228417
+            },
+            {
+                "node_id": "5391666933",
+                "distance_meters": 74.82691751637866
+            }
+        ]
+    },
+    {
+        "point_index": 4,
+        "target_x": 0.7167167167167167,
+        "target_y": 0.27015706806282724,
+        "target_latitude": -6.911296387748691,
+        "target_longitude": 107.6249902059059,
+        "candidates": [
+            {
+                "node_id": "4121100773",
+                "distance_meters": 15.75449717177965
+            },
+            {
+                "node_id": "11779895555",
+                "distance_meters": 45.122673978070175
+            },
+            {
+                "node_id": "4121100770",
+                "distance_meters": 48.50807847974034
+            },
+            {
+                "node_id": "5391666946",
+                "distance_meters": 81.31240402350508
+            },
+            {
+                "node_id": "5391666933",
+                "distance_meters": 82.55169247333694
+            }
+        ]
+    },
+    {
+        "point_index": 5,
+        "target_x": 0.7077077077077077,
+        "target_y": 0.2743455497382199,
+        "target_latitude": -6.91140934104712,
+        "target_longitude": 107.62474554284285,
+        "candidates": [
+            {
+                "node_id": "4121100773",
+                "distance_meters": 45.50860052200418
+            },
+            {
+                "node_id": "4121100770",
+                "distance_meters": 47.1365602585896
+            },
+            {
+                "node_id": "11779895555",
+                "distance_meters": 71.63351477442352
+            },
+            {
+                "node_id": "5391666946",
+                "distance_meters": 72.71786039577091
+            },
+            {
+                "node_id": "4121100890",
+                "distance_meters": 75.92435497182795
+            }
+        ]
+    },
+    {
+        "point_index": 6,
+        "target_x": 0.6996996996996997,
+        "target_y": 0.27853403141361255,
+        "target_latitude": -6.91152229434555,
+        "target_longitude": 107.62452806456456,
+        "candidates": [
+            {
+                "node_id": "4121100890",
+                "distance_meters": 51.40332040565126
+            },
+            {
+                "node_id": "4121100770",
+                "distance_meters": 59.39662568092812
+            },
+            {
+                "node_id": "4121100773",
+                "distance_meters": 72.55639020428985
+            },
+            {
+                "node_id": "5391666946",
+                "distance_meters": 73.77054451224919
+            },
+            {
+                "node_id": "4121100894",
+                "distance_meters": 74.46671738935471
+            }
+        ]
+    },
+    {
+        "point_index": 7,
+        "target_x": 0.6896896896896897,
+        "target_y": 0.2848167539267016,
+        "target_latitude": -6.911691724293194,
+        "target_longitude": 107.62425621671672,
+        "candidates": [
+            {
+                "node_id": "4121100890",
+                "distance_meters": 30.52047516746931
+            },
+            {
+                "node_id": "4121100894",
+                "distance_meters": 39.91205627525202
+            },
+            {
+                "node_id": "6459322695",
+                "distance_meters": 71.34459405879608
+            },
+            {
+                "node_id": "4121100770",
+                "distance_meters": 84.77973231093196
+            },
+            {
+                "node_id": "5391666946",
+                "distance_meters": 86.34453260762832
+            }
+        ]
+    },
+    {
+        "point_index": 8,
+        "target_x": 0.6786786786786787,
+        "target_y": 0.29214659685863875,
+        "target_latitude": -6.911889392565445,
+        "target_longitude": 107.62395718408409,
+        "candidates": [
+            {
+                "node_id": "4121100894",
+                "distance_meters": 13.186512308527305
+            },
+            {
+                "node_id": "6459322695",
+                "distance_meters": 33.32563579941368
+            },
+            {
+                "node_id": "4121100890",
+                "distance_meters": 45.36758310682695
+            },
+            {
+                "node_id": "1849907163",
+                "distance_meters": 67.7277488846411
+            },
+            {
+                "node_id": "3030478804",
+                "distance_meters": 69.01377258430121
+            }
+        ]
+    },
+    {
+        "point_index": 9,
+        "target_x": 0.6656656656656657,
+        "target_y": 0.30157068062827225,
+        "target_latitude": -6.912143537486911,
+        "target_longitude": 107.62360378188188,
+        "candidates": [
+            {
+                "node_id": "6459322695",
+                "distance_meters": 23.71298852956029
+            },
+            {
+                "node_id": "1849907163",
+                "distance_meters": 39.24110411444592
+            },
+            {
+                "node_id": "11382540875",
+                "distance_meters": 47.43643346329224
+            },
+            {
+                "node_id": "4121100894",
+                "distance_meters": 52.253198556766876
+            },
+            {
+                "node_id": "5334486759",
+                "distance_meters": 52.355527001603825
+            }
+        ]
+    },
+    {
+        "point_index": 10,
+        "target_x": 0.6226226226226226,
+        "target_y": 0.34659685863874345,
+        "target_latitude": -6.913357785445027,
+        "target_longitude": 107.62243483613614,
+        "candidates": [
+            {
+                "node_id": "4121100709",
+                "distance_meters": 38.1909492824723
+            },
+            {
+                "node_id": "1849525897",
+                "distance_meters": 69.3266940370674
+            },
+            {
+                "node_id": "6464687640",
+                "distance_meters": 106.68637285037613
+            },
+            {
+                "node_id": "6464687639",
+                "distance_meters": 110.47085767673119
+            },
+            {
+                "node_id": "4121093966",
+                "distance_meters": 113.41127192169441
+            }
+        ]
+    },
+    {
+        "point_index": 11,
+        "target_x": 0.6086086086086087,
+        "target_y": 0.36544502617801045,
+        "target_latitude": -6.913866075287959,
+        "target_longitude": 107.62205424914914,
+        "candidates": [
+            {
+                "node_id": "4121100709",
+                "distance_meters": 85.4812347706387
+            },
+            {
+                "node_id": "4121093966",
+                "distance_meters": 124.41467383700213
+            },
+            {
+                "node_id": "6464687640",
+                "distance_meters": 125.92314995682668
+            },
+            {
+                "node_id": "5360156446",
+                "distance_meters": 129.4848931090287
+            },
+            {
+                "node_id": "6464687639",
+                "distance_meters": 129.92121864612596
+            }
+        ]
+    },
+    {
+        "point_index": 12,
+        "target_x": 0.5965965965965966,
+        "target_y": 0.3549738219895288,
+        "target_latitude": -6.913583692041885,
+        "target_longitude": 107.62172803173173,
+        "candidates": [
+            {
+                "node_id": "4121100709",
+                "distance_meters": 112.28207162700232
+            },
+            {
+                "node_id": "11382540880",
+                "distance_meters": 142.30348321522786
+            },
+            {
+                "node_id": "8772942131",
+                "distance_meters": 143.319295629753
+            },
+            {
+                "node_id": "1849525897",
+                "distance_meters": 147.4237056330727
+            },
+            {
+                "node_id": "6464687640",
+                "distance_meters": 166.73129420690245
+            }
+        ]
+    },
+    {
+        "point_index": 13,
+        "target_x": 0.5605605605605606,
+        "target_y": 0.31518324607329845,
+        "target_latitude": -6.9125106357068065,
+        "target_longitude": 107.62074937947948,
+        "candidates": [
+            {
+                "node_id": "8772942131",
+                "distance_meters": 21.572310672803255
+            },
+            {
+                "node_id": "11382540880",
+                "distance_meters": 23.54357968477582
+            },
+            {
+                "node_id": "1849525860",
+                "distance_meters": 44.495253705025924
+            },
+            {
+                "node_id": "6464901100",
+                "distance_meters": 51.32794958913329
+            },
+            {
+                "node_id": "11382550194",
+                "distance_meters": 51.66742481607037
+            }
+        ]
+    },
+    {
+        "point_index": 14,
+        "target_x": 0.5395395395395396,
+        "target_y": 0.2973821989528796,
+        "target_latitude": -6.912030584188482,
+        "target_longitude": 107.620178498999,
+        "candidates": [
+            {
+                "node_id": "1849525986",
+                "distance_meters": 16.41088641823672
+            },
+            {
+                "node_id": "6464901100",
+                "distance_meters": 39.1547101233689
+            },
+            {
+                "node_id": "1849525860",
+                "distance_meters": 66.45341011505522
+            },
+            {
+                "node_id": "6464901099",
+                "distance_meters": 66.77733341494482
+            },
+            {
+                "node_id": "11382550194",
+                "distance_meters": 79.87004419121976
+            }
+        ]
+    },
+    {
+        "point_index": 15,
+        "target_x": 0.5275275275275275,
+        "target_y": 0.28900523560209423,
+        "target_latitude": -6.911804677591623,
+        "target_longitude": 107.61985228158159,
+        "candidates": [
+            {
+                "node_id": "1849525986",
+                "distance_meters": 28.031815135180405
+            },
+            {
+                "node_id": "6464901100",
+                "distance_meters": 79.61011089749763
+            },
+            {
+                "node_id": "6464901099",
+                "distance_meters": 84.57142104910473
+            },
+            {
+                "node_id": "11769066587",
+                "distance_meters": 88.44449880330298
+            },
+            {
+                "node_id": "1849525899",
+                "distance_meters": 96.78023070246711
+            }
+        ]
+    },
+    {
+        "point_index": 16,
+        "target_x": 0.5175175175175175,
+        "target_y": 0.28272251308900526,
+        "target_latitude": -6.9116352476439795,
+        "target_longitude": 107.61958043373373,
+        "candidates": [
+            {
+                "node_id": "1849525986",
+                "distance_meters": 63.4254015619884
+            },
+            {
+                "node_id": "11769066587",
+                "distance_meters": 86.2522832533952
+            },
+            {
+                "node_id": "10173744441",
+                "distance_meters": 107.76170178888302
+            },
+            {
+                "node_id": "6464901099",
+                "distance_meters": 111.17445219616974
+            },
+            {
+                "node_id": "6464901100",
+                "distance_meters": 113.78174472073532
+            }
+        ]
+    },
+    {
+        "point_index": 17,
+        "target_x": 0.5085085085085085,
+        "target_y": 0.2774869109947644,
+        "target_latitude": -6.911494056020943,
+        "target_longitude": 107.61933577067067,
+        "candidates": [
+            {
+                "node_id": "10173744441",
+                "distance_meters": 80.77734899453473
+            },
+            {
+                "node_id": "1849525986",
+                "distance_meters": 94.66460040783342
+            },
+            {
+                "node_id": "11769066587",
+                "distance_meters": 96.77680353923604
+            },
+            {
+                "node_id": "10173744438",
+                "distance_meters": 105.36549870864471
+            },
+            {
+                "node_id": "11564259401",
+                "distance_meters": 109.75533054734028
+            }
+        ]
+    },
+    {
+        "point_index": 18,
+        "target_x": 0.4994994994994995,
+        "target_y": 0.2732984293193717,
+        "target_latitude": -6.911381102722514,
+        "target_longitude": 107.6190911076076,
+        "candidates": [
+            {
+                "node_id": "10173744441",
+                "distance_meters": 57.042259190868535
+            },
+            {
+                "node_id": "11564259401",
+                "distance_meters": 83.76157909536138
+            },
+            {
+                "node_id": "10173744438",
+                "distance_meters": 84.59071680586437
+            },
+            {
+                "node_id": "6461381319",
+                "distance_meters": 93.03208064015215
+            },
+            {
+                "node_id": "13022549239",
+                "distance_meters": 96.25680261301257
+            }
+        ]
+    },
+    {
+        "point_index": 19,
+        "target_x": 0.4904904904904905,
+        "target_y": 0.26910994764397905,
+        "target_latitude": -6.911268149424084,
+        "target_longitude": 107.61884644454454,
+        "candidates": [
+            {
+                "node_id": "10173744441",
+                "distance_meters": 41.91630597494852
+            },
+            {
+                "node_id": "11564259401",
+                "distance_meters": 61.31956676733562
+            },
+            {
+                "node_id": "10173744438",
+                "distance_meters": 70.59467034198596
+            },
+            {
+                "node_id": "6461381319",
+                "distance_meters": 70.66736614104379
+            },
+            {
+                "node_id": "6461381320",
+                "distance_meters": 75.86565800195628
+            }
+        ]
+    },
+    {
+        "point_index": 20,
+        "target_x": 0.47847847847847846,
+        "target_y": 0.2649214659685864,
+        "target_latitude": -6.911155196125654,
+        "target_longitude": 107.61852022712714,
+        "candidates": [
+            {
+                "node_id": "11564259401",
+                "distance_meters": 42.92114666805845
+            },
+            {
+                "node_id": "10173744441",
+                "distance_meters": 46.109322185283325
+            },
+            {
+                "node_id": "6461381320",
+                "distance_meters": 57.421515649362135
+            },
+            {
+                "node_id": "6461381319",
+                "distance_meters": 57.60014605989209
+            },
+            {
+                "node_id": "9868010970",
+                "distance_meters": 61.213377703189764
+            }
+        ]
+    },
+    {
+        "point_index": 21,
+        "target_x": 0.4644644644644645,
+        "target_y": 0.2607329842931937,
+        "target_latitude": -6.911042242827225,
+        "target_longitude": 107.61813964014014,
+        "candidates": [
+            {
+                "node_id": "9868010970",
+                "distance_meters": 17.571356192054065
+            },
+            {
+                "node_id": "11564259401",
+                "distance_meters": 55.360333558125575
+            },
+            {
+                "node_id": "6461381320",
+                "distance_meters": 65.48184441909619
+            },
+            {
+                "node_id": "6461381319",
+                "distance_meters": 72.20376110238625
+            },
+            {
+                "node_id": "5360090933",
+                "distance_meters": 76.91159144039865
+            }
+        ]
+    },
+    {
+        "point_index": 22,
+        "target_x": 0.44244244244244246,
+        "target_y": 0.25654450261780104,
+        "target_latitude": -6.910929289528796,
+        "target_longitude": 107.61754157487488,
+        "candidates": [
+            {
+                "node_id": "9099864306",
+                "distance_meters": 32.60437371849091
+            },
+            {
+                "node_id": "5360090933",
+                "distance_meters": 37.92889730125301
+            },
+            {
+                "node_id": "9868010970",
+                "distance_meters": 49.70611708523228
+            },
+            {
+                "node_id": "2037086792",
+                "distance_meters": 64.72187399920162
+            },
+            {
+                "node_id": "1857128466",
+                "distance_meters": 101.73336685448562
+            }
+        ]
+    },
+    {
+        "point_index": 23,
+        "target_x": 0.3833833833833834,
+        "target_y": 0.25654450261780104,
+        "target_latitude": -6.910929289528796,
+        "target_longitude": 107.61593767257257,
+        "candidates": [
+            {
+                "node_id": "5850961552",
+                "distance_meters": 26.801063573338748
+            },
+            {
+                "node_id": "5850961551",
+                "distance_meters": 47.966831040662804
+            },
+            {
+                "node_id": "2041502893",
+                "distance_meters": 80.67285593014016
+            },
+            {
+                "node_id": "13022549221",
+                "distance_meters": 97.66438069475554
+            },
+            {
+                "node_id": "9762128207",
+                "distance_meters": 97.71452270391839
+            }
+        ]
+    },
+    {
+        "point_index": 24,
+        "target_x": 0.36436436436436437,
+        "target_y": 0.2607329842931937,
+        "target_latitude": -6.911042242827225,
+        "target_longitude": 107.61542116166166,
+        "candidates": [
+            {
+                "node_id": "5850961552",
+                "distance_meters": 55.583788705902904
+            },
+            {
+                "node_id": "9857208135",
+                "distance_meters": 77.88051298613432
+            },
+            {
+                "node_id": "3269450477",
+                "distance_meters": 82.37642751414249
+            },
+            {
+                "node_id": "5360090930",
+                "distance_meters": 82.95296884840889
+            },
+            {
+                "node_id": "5850961571",
+                "distance_meters": 90.72253441835133
+            }
+        ]
+    },
+    {
+        "point_index": 25,
+        "target_x": 0.35135135135135137,
+        "target_y": 0.2649214659685864,
+        "target_latitude": -6.911155196125654,
+        "target_longitude": 107.61506775945946,
+        "candidates": [
+            {
+                "node_id": "6464567857",
+                "distance_meters": 75.62078624931388
+            },
+            {
+                "node_id": "9857208135",
+                "distance_meters": 83.12209519251844
+            },
+            {
+                "node_id": "5850961571",
+                "distance_meters": 83.15685707573893
+            },
+            {
+                "node_id": "5360090930",
+                "distance_meters": 87.91350993758277
+            },
+            {
+                "node_id": "3269450477",
+                "distance_meters": 89.99605460620357
+            }
+        ]
+    },
+    {
+        "point_index": 26,
+        "target_x": 0.34134134134134136,
+        "target_y": 0.26910994764397905,
+        "target_latitude": -6.911268149424084,
+        "target_longitude": 107.61479591161161,
+        "candidates": [
+            {
+                "node_id": "6464567857",
+                "distance_meters": 47.254826111309804
+            },
+            {
+                "node_id": "13551084744",
+                "distance_meters": 68.55820227444319
+            },
+            {
+                "node_id": "11382627921",
+                "distance_meters": 74.50047245902425
+            },
+            {
+                "node_id": "13551084722",
+                "distance_meters": 77.2006456269487
+            },
+            {
+                "node_id": "5850961577",
+                "distance_meters": 84.52655188799203
+            }
+        ]
+    },
+    {
+        "point_index": 27,
+        "target_x": 0.33133133133133136,
+        "target_y": 0.2732984293193717,
+        "target_latitude": -6.911381102722514,
+        "target_longitude": 107.61452406376377,
+        "candidates": [
+            {
+                "node_id": "6464567857",
+                "distance_meters": 29.394671363992103
+            },
+            {
+                "node_id": "13551084744",
+                "distance_meters": 41.676064780728
+            },
+            {
+                "node_id": "11382627921",
+                "distance_meters": 46.45863343598951
+            },
+            {
+                "node_id": "13551084724",
+                "distance_meters": 69.68391297087834
+            },
+            {
+                "node_id": "13551084722",
+                "distance_meters": 70.63377245057963
+            }
+        ]
+    },
+    {
+        "point_index": 28,
+        "target_x": 0.3233233233233233,
+        "target_y": 0.2774869109947644,
+        "target_latitude": -6.911494056020943,
+        "target_longitude": 107.6143065854855,
+        "candidates": [
+            {
+                "node_id": "13551084744",
+                "distance_meters": 27.43483891218807
+            },
+            {
+                "node_id": "11382627921",
+                "distance_meters": 28.62055199068669
+            },
+            {
+                "node_id": "6464567857",
+                "distance_meters": 34.72560553989657
+            },
+            {
+                "node_id": "13551084724",
+                "distance_meters": 59.991586957237395
+            },
+            {
+                "node_id": "13551084723",
+                "distance_meters": 61.630388576575484
+            }
+        ]
+    },
+    {
+        "point_index": 29,
+        "target_x": 0.31431431431431434,
+        "target_y": 0.28272251308900526,
+        "target_latitude": -6.9116352476439795,
+        "target_longitude": 107.61406192242242,
+        "candidates": [
+            {
+                "node_id": "11382627921",
+                "distance_meters": 32.009573092126544
+            },
+            {
+                "node_id": "13551084744",
+                "distance_meters": 36.948392005966014
+            },
+            {
+                "node_id": "13551084723",
+                "distance_meters": 56.639929956299156
+            },
+            {
+                "node_id": "6464567857",
+                "distance_meters": 57.8081221266962
+            },
+            {
+                "node_id": "13551084724",
+                "distance_meters": 61.70876516215993
+            }
+        ]
+    },
+    {
+        "point_index": 30,
+        "target_x": 0.3053053053053053,
+        "target_y": 0.2879581151832461,
+        "target_latitude": -6.911776439267016,
+        "target_longitude": 107.61381725935937,
+        "candidates": [
+            {
+                "node_id": "11382627921",
+                "distance_meters": 56.40810984778067
+            },
+            {
+                "node_id": "13551084744",
+                "distance_meters": 62.68558160253048
+            },
+            {
+                "node_id": "13542411498",
+                "distance_meters": 63.46897471308011
+            },
+            {
+                "node_id": "7189610813",
+                "distance_meters": 65.37685169370997
+            },
+            {
+                "node_id": "9868010980",
+                "distance_meters": 65.65258969789825
+            }
+        ]
+    },
+    {
+        "point_index": 31,
+        "target_x": 0.2912912912912913,
+        "target_y": 0.29842931937172773,
+        "target_latitude": -6.91205882251309,
+        "target_longitude": 107.61343667237237,
+        "candidates": [
+            {
+                "node_id": "7189610813",
+                "distance_meters": 45.691680785443005
+            },
+            {
+                "node_id": "7189610812",
+                "distance_meters": 47.211300070226464
+            },
+            {
+                "node_id": "13542411498",
+                "distance_meters": 50.289155953304125
+            },
+            {
+                "node_id": "13542416911",
+                "distance_meters": 61.066911906919145
+            },
+            {
+                "node_id": "6464567846",
+                "distance_meters": 63.33571955361871
+            }
+        ]
+    },
+    {
+        "point_index": 32,
+        "target_x": 0.25625625625625625,
+        "target_y": 0.33507853403141363,
+        "target_latitude": -6.913047163874346,
+        "target_longitude": 107.61248520490491,
+        "candidates": [
+            {
+                "node_id": "13542411455",
+                "distance_meters": 38.48239419648426
+            },
+            {
+                "node_id": "5852601187",
+                "distance_meters": 46.25934297416823
+            },
+            {
+                "node_id": "11382279545",
+                "distance_meters": 52.98032184075708
+            },
+            {
+                "node_id": "13542411461",
+                "distance_meters": 53.187383192382775
+            },
+            {
+                "node_id": "1849525962",
+                "distance_meters": 54.46974532289676
+            }
+        ]
+    },
+    {
+        "point_index": 33,
+        "target_x": 0.24524524524524524,
+        "target_y": 0.3507853403141361,
+        "target_latitude": -6.913470738743456,
+        "target_longitude": 107.61218617227227,
+        "candidates": [
+            {
+                "node_id": "13542411455",
+                "distance_meters": 47.01324899698513
+            },
+            {
+                "node_id": "5852601187",
+                "distance_meters": 47.202943756422265
+            },
+            {
+                "node_id": "11382279545",
+                "distance_meters": 50.1783818676021
+            },
+            {
+                "node_id": "9681514586",
+                "distance_meters": 71.1908571722682
+            },
+            {
+                "node_id": "1849525962",
+                "distance_meters": 78.42661965702543
+            }
+        ]
+    },
+    {
+        "point_index": 34,
+        "target_x": 0.23823823823823823,
+        "target_y": 0.362303664921466,
+        "target_latitude": -6.913781360314136,
+        "target_longitude": 107.61199587877879,
+        "candidates": [
+            {
+                "node_id": "9681514586",
+                "distance_meters": 41.71100673061254
+            },
+            {
+                "node_id": "5841986212",
+                "distance_meters": 70.08637319153362
+            },
+            {
+                "node_id": "11382279545",
+                "distance_meters": 77.75167994477069
+            },
+            {
+                "node_id": "5852601187",
+                "distance_meters": 77.79004715405117
+            },
+            {
+                "node_id": "11380606249",
+                "distance_meters": 78.83769500152019
+            }
+        ]
+    },
+    {
+        "point_index": 35,
+        "target_x": 0.23323323323323322,
+        "target_y": 0.3717277486910995,
+        "target_latitude": -6.914035505235602,
+        "target_longitude": 107.61185995485485,
+        "candidates": [
+            {
+                "node_id": "9681514586",
+                "distance_meters": 35.92314807525722
+            },
+            {
+                "node_id": "11380606249",
+                "distance_meters": 48.93655305846635
+            },
+            {
+                "node_id": "5841986212",
+                "distance_meters": 66.21186016995968
+            },
+            {
+                "node_id": "1849526024",
+                "distance_meters": 74.58819521777946
+            },
+            {
+                "node_id": "5852601194",
+                "distance_meters": 81.32723779611615
+            }
+        ]
+    },
+    {
+        "point_index": 36,
+        "target_x": 0.22922922922922923,
+        "target_y": 0.38010471204188484,
+        "target_latitude": -6.914261411832461,
+        "target_longitude": 107.61175121571571,
+        "candidates": [
+            {
+                "node_id": "11380606249",
+                "distance_meters": 26.202558466022797
+            },
+            {
+                "node_id": "9681514586",
+                "distance_meters": 49.82917531041261
+            },
+            {
+                "node_id": "1849526024",
+                "distance_meters": 59.439083764812395
+            },
+            {
+                "node_id": "5852601194",
+                "distance_meters": 60.40364515013264
+            },
+            {
+                "node_id": "5852601195",
+                "distance_meters": 68.34652142964184
+            }
+        ]
+    },
+    {
+        "point_index": 37,
+        "target_x": 0.22522522522522523,
+        "target_y": 0.38952879581151834,
+        "target_latitude": -6.914515556753927,
+        "target_longitude": 107.61164247657658,
+        "candidates": [
+            {
+                "node_id": "11380606249",
+                "distance_meters": 23.38007022574593
+            },
+            {
+                "node_id": "5852601194",
+                "distance_meters": 47.979626958128414
+            },
+            {
+                "node_id": "5852601195",
+                "distance_meters": 48.357681934507696
+            },
+            {
+                "node_id": "1849526024",
+                "distance_meters": 54.256021367816864
+            },
+            {
+                "node_id": "5852700926",
+                "distance_meters": 68.3901205020137
+            }
+        ]
+    },
+    {
+        "point_index": 38,
+        "target_x": 0.22122122122122123,
+        "target_y": 0.40104712041884816,
+        "target_latitude": -6.914826178324607,
+        "target_longitude": 107.61153373743744,
+        "candidates": [
+            {
+                "node_id": "5852601195",
+                "distance_meters": 47.2605106519201
+            },
+            {
+                "node_id": "11380606249",
+                "distance_meters": 52.36762648813704
+            },
+            {
+                "node_id": "5852601194",
+                "distance_meters": 58.245773431600114
+            },
+            {
+                "node_id": "5852700927",
+                "distance_meters": 62.81592286254908
+            },
+            {
+                "node_id": "5852700926",
+                "distance_meters": 64.87479385511364
+            }
+        ]
+    },
+    {
+        "point_index": 39,
+        "target_x": 0.2172172172172172,
+        "target_y": 0.41361256544502617,
+        "target_latitude": -6.915165038219896,
+        "target_longitude": 107.6114249982983,
+        "candidates": [
+            {
+                "node_id": "9850326602",
+                "distance_meters": 47.35108857559901
+            },
+            {
+                "node_id": "5360156745",
+                "distance_meters": 51.1055743500958
+            },
+            {
+                "node_id": "5852700927",
+                "distance_meters": 53.01107334767859
+            },
+            {
+                "node_id": "5852601195",
+                "distance_meters": 72.25302047138216
+            },
+            {
+                "node_id": "5852600768",
+                "distance_meters": 72.93955265642532
+            }
+        ]
+    },
+    {
+        "point_index": 40,
+        "target_x": 0.2132132132132132,
+        "target_y": 0.4293193717277487,
+        "target_latitude": -6.915588613089006,
+        "target_longitude": 107.61131625915917,
+        "candidates": [
+            {
+                "node_id": "9850326602",
+                "distance_meters": 19.870302869647485
+            },
+            {
+                "node_id": "5360156745",
+                "distance_meters": 26.833451105415495
+            },
+            {
+                "node_id": "9850326603",
+                "distance_meters": 52.70622764888037
+            },
+            {
+                "node_id": "5852600768",
+                "distance_meters": 67.33028073735262
+            },
+            {
+                "node_id": "5852700927",
+                "distance_meters": 77.45643603602836
+            }
+        ]
+    },
+    {
+        "point_index": 41,
+        "target_x": 0.2092092092092092,
+        "target_y": 0.45759162303664924,
+        "target_latitude": -6.916351047853404,
+        "target_longitude": 107.61120752002002,
+        "candidates": [
+            {
+                "node_id": "9850326603",
+                "distance_meters": 37.69439457289922
+            },
+            {
+                "node_id": "10157598890",
+                "distance_meters": 59.09068546500862
+            },
+            {
+                "node_id": "5360155446",
+                "distance_meters": 61.05990786659961
+            },
+            {
+                "node_id": "5360155448",
+                "distance_meters": 64.4277028668875
+            },
+            {
+                "node_id": "10801871210",
+                "distance_meters": 69.23022817522458
+            }
+        ]
+    },
+    {
+        "point_index": 42,
+        "target_x": 0.21121121121121122,
+        "target_y": 0.5267015706806283,
+        "target_latitude": -6.918214777277488,
+        "target_longitude": 107.6112618895896,
+        "candidates": [
+            {
+                "node_id": "5358280196",
+                "distance_meters": 25.694046361835703
+            },
+            {
+                "node_id": "1849525808",
+                "distance_meters": 40.9316552373037
+            },
+            {
+                "node_id": "1849525832",
+                "distance_meters": 49.061640566219324
+            },
+            {
+                "node_id": "5358280197",
+                "distance_meters": 78.57765103876669
+            },
+            {
+                "node_id": "12955460776",
+                "distance_meters": 79.89949004461711
+            }
+        ]
+    },
+    {
+        "point_index": 43,
+        "target_x": 0.21521521521521522,
+        "target_y": 0.5465968586387434,
+        "target_latitude": -6.918751305445026,
+        "target_longitude": 107.61137062872874,
+        "candidates": [
+            {
+                "node_id": "12955460776",
+                "distance_meters": 19.111004363174974
+            },
+            {
+                "node_id": "1849525808",
+                "distance_meters": 29.31569427248396
+            },
+            {
+                "node_id": "12955460777",
+                "distance_meters": 46.399491262105066
+            },
+            {
+                "node_id": "1849525832",
+                "distance_meters": 66.50433364610771
+            },
+            {
+                "node_id": "5358280196",
+                "distance_meters": 83.80337121863484
+            }
+        ]
+    },
+    {
+        "point_index": 44,
+        "target_x": 0.21921921921921922,
+        "target_y": 0.562303664921466,
+        "target_latitude": -6.919174880314136,
+        "target_longitude": 107.61147936786787,
+        "candidates": [
+            {
+                "node_id": "12955460776",
+                "distance_meters": 29.5249279568156
+            },
+            {
+                "node_id": "12955460777",
+                "distance_meters": 56.148686637963024
+            },
+            {
+                "node_id": "12008713342",
+                "distance_meters": 63.0831099947361
+            },
+            {
+                "node_id": "1849525808",
+                "distance_meters": 73.75368315743607
+            },
+            {
+                "node_id": "10799295644",
+                "distance_meters": 81.7334504675204
+            }
+        ]
+    },
+    {
+        "point_index": 45,
+        "target_x": 0.22322322322322322,
+        "target_y": 0.5759162303664922,
+        "target_latitude": -6.919541978534031,
+        "target_longitude": 107.61158810700701,
+        "candidates": [
+            {
+                "node_id": "10157979518",
+                "distance_meters": 50.22526943245381
+            },
+            {
+                "node_id": "10799295644",
+                "distance_meters": 51.09744576406855
+            },
+            {
+                "node_id": "1849525793",
+                "distance_meters": 56.74775157381461
+            },
+            {
+                "node_id": "11107827249",
+                "distance_meters": 57.67321523212441
+            },
+            {
+                "node_id": "10799295646",
+                "distance_meters": 58.81871861413473
+            }
+        ]
+    },
+    {
+        "point_index": 46,
+        "target_x": 0.22722722722722724,
+        "target_y": 0.5863874345549738,
+        "target_latitude": -6.919824361780105,
+        "target_longitude": 107.61169684614615,
+        "candidates": [
+            {
+                "node_id": "10799295646",
+                "distance_meters": 26.463670017626324
+            },
+            {
+                "node_id": "5852601202",
+                "distance_meters": 30.488586623007887
+            },
+            {
+                "node_id": "10157979518",
+                "distance_meters": 31.148798952046135
+            },
+            {
+                "node_id": "11107827249",
+                "distance_meters": 36.63924638762418
+            },
+            {
+                "node_id": "10799295644",
+                "distance_meters": 46.83739025763795
+            }
+        ]
+    },
+    {
+        "point_index": 47,
+        "target_x": 0.23123123123123124,
+        "target_y": 0.5979057591623037,
+        "target_latitude": -6.920134983350786,
+        "target_longitude": 107.61180558528528,
+        "candidates": [
+            {
+                "node_id": "5852601202",
+                "distance_meters": 11.386924270842226
+            },
+            {
+                "node_id": "10799295646",
+                "distance_meters": 17.02229172097151
+            },
+            {
+                "node_id": "11107827254",
+                "distance_meters": 31.87742965984873
+            },
+            {
+                "node_id": "11107827255",
+                "distance_meters": 35.26858339943261
+            },
+            {
+                "node_id": "10799293289",
+                "distance_meters": 38.24538718982312
+            }
+        ]
+    },
+    {
+        "point_index": 48,
+        "target_x": 0.23523523523523523,
+        "target_y": 0.6073298429319371,
+        "target_latitude": -6.920389128272252,
+        "target_longitude": 107.61191432442443,
+        "candidates": [
+            {
+                "node_id": "5852600777",
+                "distance_meters": 16.66153896046825
+            },
+            {
+                "node_id": "10799293288",
+                "distance_meters": 25.67385071352972
+            },
+            {
+                "node_id": "5852600780",
+                "distance_meters": 30.739860650672203
+            },
+            {
+                "node_id": "5852600781",
+                "distance_meters": 30.75675753422707
+            },
+            {
+                "node_id": "10799293289",
+                "distance_meters": 32.48974835544148
+            }
+        ]
+    },
+    {
+        "point_index": 49,
+        "target_x": 0.23923923923923923,
+        "target_y": 0.6167539267015707,
+        "target_latitude": -6.9206432731937175,
+        "target_longitude": 107.61202306356357,
+        "candidates": [
+            {
+                "node_id": "5852600777",
+                "distance_meters": 15.212106656273027
+            },
+            {
+                "node_id": "10799293288",
+                "distance_meters": 16.45269534009985
+            },
+            {
+                "node_id": "5852600780",
+                "distance_meters": 19.386328629388714
+            },
+            {
+                "node_id": "9678769289",
+                "distance_meters": 23.89837062355968
+            },
+            {
+                "node_id": "10799474769",
+                "distance_meters": 26.753451842222525
+            }
+        ]
+    },
+    {
+        "point_index": 50,
+        "target_x": 0.24324324324324326,
+        "target_y": 0.625130890052356,
+        "target_latitude": -6.920869179790576,
+        "target_longitude": 107.6121318027027,
+        "candidates": [
+            {
+                "node_id": "9678769289",
+                "distance_meters": 3.9827537322823807
+            },
+            {
+                "node_id": "10799474769",
+                "distance_meters": 5.871708840307525
+            },
+            {
+                "node_id": "5852600780",
+                "distance_meters": 38.00159121227824
+            },
+            {
+                "node_id": "10799293288",
+                "distance_meters": 38.91079226793585
+            },
+            {
+                "node_id": "5852600777",
+                "distance_meters": 42.521583423968266
+            }
+        ]
+    },
+    {
+        "point_index": 51,
+        "target_x": 0.24824824824824826,
+        "target_y": 0.6345549738219896,
+        "target_latitude": -6.921123324712042,
+        "target_longitude": 107.61226772662663,
+        "candidates": [
+            {
+                "node_id": "5853019785",
+                "distance_meters": 30.263116403464842
+            },
+            {
+                "node_id": "10799474769",
+                "distance_meters": 33.921665297012645
+            },
+            {
+                "node_id": "10799293287",
+                "distance_meters": 34.20088302103912
+            },
+            {
+                "node_id": "9678769289",
+                "distance_meters": 35.9241244375184
+            },
+            {
+                "node_id": "10799474767",
+                "distance_meters": 58.40572735207549
+            }
+        ]
+    },
+    {
+        "point_index": 52,
+        "target_x": 0.25325325325325326,
+        "target_y": 0.643979057591623,
+        "target_latitude": -6.921377469633508,
+        "target_longitude": 107.61240365055055,
+        "candidates": [
+            {
+                "node_id": "5853019785",
+                "distance_meters": 37.3111817155748
+            },
+            {
+                "node_id": "10799293287",
+                "distance_meters": 43.53692893753092
+            },
+            {
+                "node_id": "9785228552",
+                "distance_meters": 43.826131245052494
+            },
+            {
+                "node_id": "10799474767",
+                "distance_meters": 43.83617949297077
+            },
+            {
+                "node_id": "14055610021",
+                "distance_meters": 46.15747619100429
+            }
+        ]
+    },
+    {
+        "point_index": 53,
+        "target_x": 0.25925925925925924,
+        "target_y": 0.6544502617801047,
+        "target_latitude": -6.921659852879581,
+        "target_longitude": 107.61256675925927,
+        "candidates": [
+            {
+                "node_id": "14055610021",
+                "distance_meters": 15.523426602537386
+            },
+            {
+                "node_id": "10799474763",
+                "distance_meters": 19.54180973341248
+            },
+            {
+                "node_id": "9785228552",
+                "distance_meters": 21.6541798089919
+            },
+            {
+                "node_id": "5853019777",
+                "distance_meters": 22.180019829370156
+            },
+            {
+                "node_id": "10799485885",
+                "distance_meters": 22.959542519898726
+            }
+        ]
+    },
+    {
+        "point_index": 54,
+        "target_x": 0.26626626626626626,
+        "target_y": 0.6659685863874345,
+        "target_latitude": -6.921970474450262,
+        "target_longitude": 107.61275705275276,
+        "candidates": [
+            {
+                "node_id": "9189386406",
+                "distance_meters": 2.955632228193048
+            },
+            {
+                "node_id": "10799485884",
+                "distance_meters": 11.226139295378742
+            },
+            {
+                "node_id": "10799485883",
+                "distance_meters": 11.867659364787595
+            },
+            {
+                "node_id": "9785228555",
+                "distance_meters": 18.43509322176203
+            },
+            {
+                "node_id": "32527710",
+                "distance_meters": 18.903874233302847
+            }
+        ]
+    },
+    {
+        "point_index": 55,
+        "target_x": 0.27427427427427425,
+        "target_y": 0.6785340314136126,
+        "target_latitude": -6.92230933434555,
+        "target_longitude": 107.61297453103103,
+        "candidates": [
+            {
+                "node_id": "9189386405",
+                "distance_meters": 33.64901434388378
+            },
+            {
+                "node_id": "9189386406",
+                "distance_meters": 42.640655462150676
+            },
+            {
+                "node_id": "10799485882",
+                "distance_meters": 44.221117413307525
+            },
+            {
+                "node_id": "10799485883",
+                "distance_meters": 49.51307428901903
+            },
+            {
+                "node_id": "5358280960",
+                "distance_meters": 52.43910211798977
+            }
+        ]
+    },
+    {
+        "point_index": 56,
+        "target_x": 0.28428428428428426,
+        "target_y": 0.6931937172774869,
+        "target_latitude": -6.922704670890052,
+        "target_longitude": 107.61324637887888,
+        "candidates": [
+            {
+                "node_id": "3110083501",
+                "distance_meters": 76.29996232905634
+            },
+            {
+                "node_id": "9189386405",
+                "distance_meters": 82.77943093712905
+            },
+            {
+                "node_id": "10799485882",
+                "distance_meters": 90.66738167131857
+            },
+            {
+                "node_id": "9189386406",
+                "distance_meters": 95.78835808603024
+            },
+            {
+                "node_id": "5853019789",
+                "distance_meters": 95.91636411920403
+            }
+        ]
+    },
+    {
+        "point_index": 57,
+        "target_x": 0.2992992992992993,
+        "target_y": 0.7130890052356021,
+        "target_latitude": -6.923241199057592,
+        "target_longitude": 107.61365415065065,
+        "candidates": [
+            {
+                "node_id": "3110083501",
+                "distance_meters": 2.5115702924444947
+            },
+            {
+                "node_id": "5358281027",
+                "distance_meters": 53.670130694294876
+            },
+            {
+                "node_id": "3277363484",
+                "distance_meters": 96.84013251322142
+            },
+            {
+                "node_id": "3110083503",
+                "distance_meters": 100.33329118608742
+            },
+            {
+                "node_id": "9676087252",
+                "distance_meters": 100.97243888438055
+            }
+        ]
+    },
+    {
+        "point_index": 58,
+        "target_x": 0.3353353353353353,
+        "target_y": 0.7549738219895288,
+        "target_latitude": -6.924370732041885,
+        "target_longitude": 107.6146328029029,
+        "candidates": [
+            {
+                "node_id": "9664721427",
+                "distance_meters": 32.40609106352479
+            },
+            {
+                "node_id": "11287959867",
+                "distance_meters": 33.08516714435433
+            },
+            {
+                "node_id": "3110083505",
+                "distance_meters": 34.792558016138756
+            },
+            {
+                "node_id": "9684272356",
+                "distance_meters": 35.72820496426407
+            },
+            {
+                "node_id": "9855706738",
+                "distance_meters": 57.06561191857882
+            }
+        ]
+    },
+    {
+        "point_index": 59,
+        "target_x": 0.3663663663663664,
+        "target_y": 0.7853403141361257,
+        "target_latitude": -6.925189643455497,
+        "target_longitude": 107.61547553123123,
+        "candidates": [
+            {
+                "node_id": "2493371622",
+                "distance_meters": 18.724546995508476
+            },
+            {
+                "node_id": "5358280982",
+                "distance_meters": 23.19984623476568
+            },
+            {
+                "node_id": "5358280964",
+                "distance_meters": 47.82589126780451
+            },
+            {
+                "node_id": "5358280968",
+                "distance_meters": 49.70093420567595
+            },
+            {
+                "node_id": "9857837936",
+                "distance_meters": 50.70058657926694
+            }
+        ]
+    },
+    {
+        "point_index": 60,
+        "target_x": 0.4344344344344344,
+        "target_y": 0.8523560209424084,
+        "target_latitude": -6.926996896230366,
+        "target_longitude": 107.6173240965966,
+        "candidates": [
+            {
+                "node_id": "9859541994",
+                "distance_meters": 36.63878808672934
+            },
+            {
+                "node_id": "3110227046",
+                "distance_meters": 43.65641156109648
+            },
+            {
+                "node_id": "11369783821",
+                "distance_meters": 55.76957618353638
+            },
+            {
+                "node_id": "11369783819",
+                "distance_meters": 66.41340624771831
+            },
+            {
+                "node_id": "11347431428",
+                "distance_meters": 75.73455166336626
+            }
+        ]
+    },
+    {
+        "point_index": 61,
+        "target_x": 0.47047047047047047,
+        "target_y": 0.8858638743455497,
+        "target_latitude": -6.927900522617802,
+        "target_longitude": 107.61830274884885,
+        "candidates": [
+            {
+                "node_id": "3110227061",
+                "distance_meters": 43.98442023540149
+            },
+            {
+                "node_id": "3110227056",
+                "distance_meters": 52.561982966649104
+            },
+            {
+                "node_id": "11347264259",
+                "distance_meters": 67.7636747714236
+            },
+            {
+                "node_id": "3110227062",
+                "distance_meters": 72.72139467598565
+            },
+            {
+                "node_id": "6470065668",
+                "distance_meters": 73.08095182987785
+            }
+        ]
+    },
+    {
+        "point_index": 62,
+        "target_x": 0.4994994994994995,
+        "target_y": 0.912041884816754,
+        "target_latitude": -6.928606480732984,
+        "target_longitude": 107.6190911076076,
+        "candidates": [
+            {
+                "node_id": "3110090758",
+                "distance_meters": 39.79397194874864
+            },
+            {
+                "node_id": "6469933723",
+                "distance_meters": 53.06023041009823
+            },
+            {
+                "node_id": "6470065668",
+                "distance_meters": 57.745081566299596
+            },
+            {
+                "node_id": "11347264259",
+                "distance_meters": 58.663946770886064
+            },
+            {
+                "node_id": "29434775",
+                "distance_meters": 73.17410883800032
+            }
+        ]
+    },
+    {
+        "point_index": 63,
+        "target_x": 0.5265265265265265,
+        "target_y": 0.9361256544502617,
+        "target_latitude": -6.929255962198953,
+        "target_longitude": 107.6198250967968,
+        "candidates": [
+            {
+                "node_id": "2756811114",
+                "distance_meters": 22.156737557509185
+            },
+            {
+                "node_id": "11347264257",
+                "distance_meters": 29.711602661228667
+            },
+            {
+                "node_id": "11347520098",
+                "distance_meters": 52.82196865293729
+            },
+            {
+                "node_id": "29434769",
+                "distance_meters": 61.00636257915492
+            },
+            {
+                "node_id": "11347520099",
+                "distance_meters": 65.1143437188322
+            }
+        ]
+    },
+    {
+        "point_index": 64,
+        "target_x": 0.5535535535535535,
+        "target_y": 0.9602094240837696,
+        "target_latitude": -6.9299054436649214,
+        "target_longitude": 107.62055908598599,
+        "candidates": [
+            {
+                "node_id": "11347520103",
+                "distance_meters": 16.857764526669992
+            },
+            {
+                "node_id": "11347520105",
+                "distance_meters": 24.280317757323267
+            },
+            {
+                "node_id": "3110090786",
+                "distance_meters": 32.308966032249565
+            },
+            {
+                "node_id": "11347520102",
+                "distance_meters": 36.16957938087786
+            },
+            {
+                "node_id": "11347520100",
+                "distance_meters": 41.39525869426042
+            }
+        ]
+    },
+    {
+        "point_index": 65,
+        "target_x": 0.5805805805805806,
+        "target_y": 0.9842931937172775,
+        "target_latitude": -6.93055492513089,
+        "target_longitude": 107.62129307517517,
+        "candidates": [
+            {
+                "node_id": "29434770",
+                "distance_meters": 31.16645279266376
+            },
+            {
+                "node_id": "3110090824",
+                "distance_meters": 61.083006820811235
+            },
+            {
+                "node_id": "11347520105",
+                "distance_meters": 99.98429231714626
+            },
+            {
+                "node_id": "11347520103",
+                "distance_meters": 102.02567007547944
+            },
+            {
+                "node_id": "11347520100",
+                "distance_meters": 112.02906542470564
+            }
+        ]
+    },
+    {
+        "point_index": 66,
+        "target_x": 0.6146146146146146,
+        "target_y": 1.0,
+        "target_latitude": -6.9309785,
+        "target_longitude": 107.62221735785786,
+        "candidates": [
+            {
+                "node_id": "12986852699",
+                "distance_meters": 23.915640949682807
+            },
+            {
+                "node_id": "3110090824",
+                "distance_meters": 52.911149595932315
+            },
+            {
+                "node_id": "10291125633",
+                "distance_meters": 61.462774788003465
+            },
+            {
+                "node_id": "7715488316",
+                "distance_meters": 63.883103870500854
+            },
+            {
+                "node_id": "5395151815",
+                "distance_meters": 126.40530482980785
+            }
+        ]
+    },
+    {
+        "point_index": 67,
+        "target_x": 0.6416416416416416,
+        "target_y": 0.9759162303664921,
+        "target_latitude": -6.930329018534032,
+        "target_longitude": 107.62295134704705,
+        "candidates": [
+            {
+                "node_id": "8424695276",
+                "distance_meters": 30.573753673054462
+            },
+            {
+                "node_id": "7715488316",
+                "distance_meters": 47.8460999593009
+            },
+            {
+                "node_id": "10291125633",
+                "distance_meters": 47.9552129276542
+            },
+            {
+                "node_id": "3110090799",
+                "distance_meters": 50.934177508112285
+            },
+            {
+                "node_id": "10291125632",
+                "distance_meters": 59.43745328443981
+            }
+        ]
+    },
+    {
+        "point_index": 68,
+        "target_x": 0.6696696696696697,
+        "target_y": 0.9507853403141361,
+        "target_latitude": -6.9296512987434555,
+        "target_longitude": 107.62371252102102,
+        "candidates": [
+            {
+                "node_id": "3110090791",
+                "distance_meters": 32.84923405435793
+            },
+            {
+                "node_id": "8424695279",
+                "distance_meters": 37.9647024969753
+            },
+            {
+                "node_id": "3110090781",
+                "distance_meters": 48.15300639764884
+            },
+            {
+                "node_id": "8424695277",
+                "distance_meters": 53.450396337920594
+            },
+            {
+                "node_id": "3110090802",
+                "distance_meters": 57.04063805339515
+            }
+        ]
+    },
+    {
+        "point_index": 69,
+        "target_x": 0.6946946946946947,
+        "target_y": 0.9287958115183246,
+        "target_latitude": -6.929058293926702,
+        "target_longitude": 107.62439214064064,
+        "candidates": [
+            {
+                "node_id": "9157589555",
+                "distance_meters": 4.147075003485988
+            },
+            {
+                "node_id": "9157589557",
+                "distance_meters": 10.02798815169624
+            },
+            {
+                "node_id": "5397591825",
+                "distance_meters": 10.994939611007974
+            },
+            {
+                "node_id": "10291125644",
+                "distance_meters": 16.946464201616944
+            },
+            {
+                "node_id": "9157589562",
+                "distance_meters": 22.278381257606274
+            }
+        ]
+    },
+    {
+        "point_index": 70,
+        "target_x": 0.7247247247247247,
+        "target_y": 0.9015706806282723,
+        "target_latitude": -6.928324097486911,
+        "target_longitude": 107.62520768418419,
+        "candidates": [
+            {
+                "node_id": "1778148698",
+                "distance_meters": 15.831072605770416
+            },
+            {
+                "node_id": "1778148899",
+                "distance_meters": 25.48643489725883
+            },
+            {
+                "node_id": "5397591822",
+                "distance_meters": 28.508534612634094
+            },
+            {
+                "node_id": "11303018120",
+                "distance_meters": 31.080575008715854
+            },
+            {
+                "node_id": "9157260948",
+                "distance_meters": 34.51220452636435
+            }
+        ]
+    },
+    {
+        "point_index": 71,
+        "target_x": 0.7537537537537538,
+        "target_y": 0.875392670157068,
+        "target_latitude": -6.927618139371728,
+        "target_longitude": 107.62599604294294,
+        "candidates": [
+            {
+                "node_id": "1778148709",
+                "distance_meters": 35.33663069146604
+            },
+            {
+                "node_id": "5865396272",
+                "distance_meters": 54.74097738953236
+            },
+            {
+                "node_id": "6643850548",
+                "distance_meters": 59.145061644019236
+            },
+            {
+                "node_id": "1778148754",
+                "distance_meters": 66.48780334362186
+            },
+            {
+                "node_id": "5395151721",
+                "distance_meters": 73.70739214985979
+            }
+        ]
+    },
+    {
+        "point_index": 72,
+        "target_x": 0.7837837837837838,
+        "target_y": 0.8460732984293193,
+        "target_latitude": -6.926827466282723,
+        "target_longitude": 107.62681158648648,
+        "candidates": [
+            {
+                "node_id": "5395151721",
+                "distance_meters": 53.644370406959254
+            },
+            {
+                "node_id": "10291125672",
+                "distance_meters": 56.34752426464915
+            },
+            {
+                "node_id": "1778148754",
+                "distance_meters": 59.344409944759356
+            },
+            {
+                "node_id": "6643850548",
+                "distance_meters": 95.91850501637569
+            },
+            {
+                "node_id": "10291125673",
+                "distance_meters": 107.7154095019199
+            }
+        ]
+    },
+    {
+        "point_index": 73,
+        "target_x": 0.8168168168168168,
+        "target_y": 0.8146596858638744,
+        "target_latitude": -6.925980316544503,
+        "target_longitude": 107.62770868438439,
+        "candidates": [
+            {
+                "node_id": "5395151828",
+                "distance_meters": 45.56617356875851
+            },
+            {
+                "node_id": "10291125673",
+                "distance_meters": 49.48197690935326
+            },
+            {
+                "node_id": "5865284865",
+                "distance_meters": 60.321142516054955
+            },
+            {
+                "node_id": "10291223793",
+                "distance_meters": 64.31992880543184
+            },
+            {
+                "node_id": "5865284867",
+                "distance_meters": 65.21327727261831
+            }
+        ]
+    },
+    {
+        "point_index": 74,
+        "target_x": 0.9079079079079079,
+        "target_y": 0.7172774869109948,
+        "target_latitude": -6.923354152356021,
+        "target_longitude": 107.6301824997998,
+        "candidates": [
+            {
+                "node_id": "1667728667",
+                "distance_meters": 2.284547895661175
+            },
+            {
+                "node_id": "7712789363",
+                "distance_meters": 27.501863676871842
+            },
+            {
+                "node_id": "8425386430",
+                "distance_meters": 28.50396566656452
+            },
+            {
+                "node_id": "11364729285",
+                "distance_meters": 56.75371804297802
+            },
+            {
+                "node_id": "11365366780",
+                "distance_meters": 60.21964377285397
+            }
+        ]
+    },
+    {
+        "point_index": 75,
+        "target_x": 0.9259259259259259,
+        "target_y": 0.694240837696335,
+        "target_latitude": -6.92273290921466,
+        "target_longitude": 107.63067182592593,
+        "candidates": [
+            {
+                "node_id": "7712789380",
+                "distance_meters": 6.1201737092196185
+            },
+            {
+                "node_id": "11365366781",
+                "distance_meters": 35.96058653013607
+            },
+            {
+                "node_id": "7712789379",
+                "distance_meters": 37.83478741493866
+            },
+            {
+                "node_id": "11365366786",
+                "distance_meters": 41.93046566524028
+            },
+            {
+                "node_id": "11365366784",
+                "distance_meters": 47.61338038079529
+            }
+        ]
+    },
+    {
+        "point_index": 76,
+        "target_x": 0.9369369369369369,
+        "target_y": 0.6785340314136126,
+        "target_latitude": -6.92230933434555,
+        "target_longitude": 107.63097085855856,
+        "candidates": [
+            {
+                "node_id": "5395152063",
+                "distance_meters": 16.393401511483113
+            },
+            {
+                "node_id": "11365366784",
+                "distance_meters": 34.331373794353325
+            },
+            {
+                "node_id": "5395152078",
+                "distance_meters": 45.67210377437542
+            },
+            {
+                "node_id": "11365366786",
+                "distance_meters": 51.30231532210995
+            },
+            {
+                "node_id": "7712789380",
+                "distance_meters": 55.53313179860661
+            }
+        ]
+    },
+    {
+        "point_index": 77,
+        "target_x": 0.944944944944945,
+        "target_y": 0.6659685863874345,
+        "target_latitude": -6.921970474450262,
+        "target_longitude": 107.63118833683684,
+        "candidates": [
+            {
+                "node_id": "8425198626",
+                "distance_meters": 17.257598154841272
+            },
+            {
+                "node_id": "5395152063",
+                "distance_meters": 30.277507080063923
+            },
+            {
+                "node_id": "5395152078",
+                "distance_meters": 40.666304606477546
+            },
+            {
+                "node_id": "8425198629",
+                "distance_meters": 69.86140580982324
+            },
+            {
+                "node_id": "11365366784",
+                "distance_meters": 70.77274380637795
+            }
+        ]
+    },
+    {
+        "point_index": 78,
+        "target_x": 0.9519519519519519,
+        "target_y": 0.6544502617801047,
+        "target_latitude": -6.921659852879581,
+        "target_longitude": 107.63137863033033,
+        "candidates": [
+            {
+                "node_id": "8425198626",
+                "distance_meters": 29.88814959989907
+            },
+            {
+                "node_id": "8425198629",
+                "distance_meters": 54.8867026863829
+            },
+            {
+                "node_id": "13752009030",
+                "distance_meters": 64.23695370221708
+            },
+            {
+                "node_id": "5395152078",
+                "distance_meters": 69.02611040827271
+            },
+            {
+                "node_id": "5395152063",
+                "distance_meters": 70.38210777013532
+            }
+        ]
+    },
+    {
+        "point_index": 79,
+        "target_x": 0.958958958958959,
+        "target_y": 0.6429319371727749,
+        "target_latitude": -6.921349231308901,
+        "target_longitude": 107.63156892382382,
+        "candidates": [
+            {
+                "node_id": "13752009030",
+                "distance_meters": 26.246418666690545
+            },
+            {
+                "node_id": "13752009017",
+                "distance_meters": 43.602825336568394
+            },
+            {
+                "node_id": "1667722839",
+                "distance_meters": 46.294087627579856
+            },
+            {
+                "node_id": "13752009067",
+                "distance_meters": 57.20536388652154
+            },
+            {
+                "node_id": "13752009026",
+                "distance_meters": 59.665973395258625
+            }
+        ]
+    },
+    {
+        "point_index": 80,
+        "target_x": 0.963963963963964,
+        "target_y": 0.6335078534031413,
+        "target_latitude": -6.921095086387434,
+        "target_longitude": 107.63170484774774,
+        "candidates": [
+            {
+                "node_id": "13752009030",
+                "distance_meters": 18.421388109059144
+            },
+            {
+                "node_id": "13752009026",
+                "distance_meters": 28.2270345676168
+            },
+            {
+                "node_id": "13752009017",
+                "distance_meters": 30.908716130548907
+            },
+            {
+                "node_id": "1667722839",
+                "distance_meters": 33.275074688883585
+            },
+            {
+                "node_id": "13752009067",
+                "distance_meters": 34.710600631539506
+            }
+        ]
+    },
+    {
+        "point_index": 81,
+        "target_x": 0.9679679679679679,
+        "target_y": 0.625130890052356,
+        "target_latitude": -6.920869179790576,
+        "target_longitude": 107.63181358688689,
+        "candidates": [
+            {
+                "node_id": "13752009026",
+                "distance_meters": 6.455468668775378
+            },
+            {
+                "node_id": "13752009067",
+                "distance_meters": 31.626077849725945
+            },
+            {
+                "node_id": "13752009030",
+                "distance_meters": 41.66687181359088
+            },
+            {
+                "node_id": "13752009017",
+                "distance_meters": 43.253608706365185
+            },
+            {
+                "node_id": "1667722839",
+                "distance_meters": 44.15991986515978
+            }
+        ]
+    },
+    {
+        "point_index": 82,
+        "target_x": 0.9719719719719719,
+        "target_y": 0.6167539267015707,
+        "target_latitude": -6.9206432731937175,
+        "target_longitude": 107.63192232602603,
+        "candidates": [
+            {
+                "node_id": "13752009026",
+                "distance_meters": 28.926231212936973
+            },
+            {
+                "node_id": "13752009018",
+                "distance_meters": 35.65474791976943
+            },
+            {
+                "node_id": "13752009067",
+                "distance_meters": 48.43282540254981
+            },
+            {
+                "node_id": "13752009046",
+                "distance_meters": 64.01698112766212
+            },
+            {
+                "node_id": "13752009017",
+                "distance_meters": 65.85245681663412
+            }
+        ]
+    },
+    {
+        "point_index": 83,
+        "target_x": 0.975975975975976,
+        "target_y": 0.6083769633507854,
+        "target_latitude": -6.920417366596859,
+        "target_longitude": 107.63203106516517,
+        "candidates": [
+            {
+                "node_id": "13752009018",
+                "distance_meters": 26.13496708317829
+            },
+            {
+                "node_id": "13752009026",
+                "distance_meters": 56.40857402485428
+            },
+            {
+                "node_id": "1667721580",
+                "distance_meters": 59.36157133382147
+            },
+            {
+                "node_id": "13752009046",
+                "distance_meters": 62.73116234089742
+            },
+            {
+                "node_id": "13752009067",
+                "distance_meters": 72.39762108584453
+            }
+        ]
+    },
+    {
+        "point_index": 84,
+        "target_x": 0.97997997997998,
+        "target_y": 0.5989528795811518,
+        "target_latitude": -6.920163221675393,
+        "target_longitude": 107.6321398043043,
+        "candidates": [
+            {
+                "node_id": "13752009018",
+                "distance_meters": 41.96911137987406
+            },
+            {
+                "node_id": "1667721580",
+                "distance_meters": 61.13007042968131
+            },
+            {
+                "node_id": "13752009046",
+                "distance_meters": 73.38290214113367
+            },
+            {
+                "node_id": "13752009026",
+                "distance_meters": 86.86175287762207
+            },
+            {
+                "node_id": "13752009067",
+                "distance_meters": 100.73424537996362
+            }
+        ]
+    },
+    {
+        "point_index": 85,
+        "target_x": 0.983983983983984,
+        "target_y": 0.5884816753926702,
+        "target_latitude": -6.91988083842932,
+        "target_longitude": 107.63224854344344,
+        "candidates": [
+            {
+                "node_id": "13752009018",
+                "distance_meters": 70.98433185061985
+            },
+            {
+                "node_id": "1667721580",
+                "distance_meters": 79.21013760193318
+            },
+            {
+                "node_id": "13752009046",
+                "distance_meters": 94.76356748574787
+            },
+            {
+                "node_id": "13752009026",
+                "distance_meters": 120.242431965793
+            },
+            {
+                "node_id": "5391666847",
+                "distance_meters": 130.41556476192022
+            }
+        ]
+    },
+    {
+        "point_index": 86,
+        "target_x": 0.987987987987988,
+        "target_y": 0.5759162303664922,
+        "target_latitude": -6.919541978534031,
+        "target_longitude": 107.63235728258257,
+        "candidates": [
+            {
+                "node_id": "13752009018",
+                "distance_meters": 107.96741603794366
+            },
+            {
+                "node_id": "1667721580",
+                "distance_meters": 111.36862267983577
+            },
+            {
+                "node_id": "13752009046",
+                "distance_meters": 125.73185731875057
+            },
+            {
+                "node_id": "13551225783",
+                "distance_meters": 131.60913091656218
+            },
+            {
+                "node_id": "13551225785",
+                "distance_meters": 136.1356118237827
+            }
+        ]
+    },
+    {
+        "point_index": 87,
+        "target_x": 0.991991991991992,
+        "target_y": 0.5633507853403141,
+        "target_latitude": -6.919203118638744,
+        "target_longitude": 107.63246602172173,
+        "candidates": [
+            {
+                "node_id": "12809462426",
+                "distance_meters": 108.73690277564515
+            },
+            {
+                "node_id": "11800703824",
+                "distance_meters": 111.22011868562385
+            },
+            {
+                "node_id": "11800703841",
+                "distance_meters": 112.1047019138923
+            },
+            {
+                "node_id": "13551225783",
+                "distance_meters": 115.16303254096013
+            },
+            {
+                "node_id": "11800703842",
+                "distance_meters": 117.83306219502477
+            }
+        ]
+    },
+    {
+        "point_index": 88,
+        "target_x": 0.995995995995996,
+        "target_y": 0.5476439790575917,
+        "target_latitude": -6.9187795437696336,
+        "target_longitude": 107.63257476086086,
+        "candidates": [
+            {
+                "node_id": "11800703824",
+                "distance_meters": 72.80125767113327
+            },
+            {
+                "node_id": "12809462426",
+                "distance_meters": 75.9366308156366
+            },
+            {
+                "node_id": "11800703825",
+                "distance_meters": 82.2425246105473
+            },
+            {
+                "node_id": "11800703820",
+                "distance_meters": 85.19329675939865
+            },
+            {
+                "node_id": "11800703841",
+                "distance_meters": 85.84322022062403
+            }
+        ]
+    },
+    {
+        "point_index": 89,
+        "target_x": 1.0,
+        "target_y": 0.5277486910994764,
+        "target_latitude": -6.918243015602094,
+        "target_longitude": 107.6326835,
+        "candidates": [
+            {
+                "node_id": "11800703821",
+                "distance_meters": 42.5121659772835
+            },
+            {
+                "node_id": "11800703824",
+                "distance_meters": 52.724559717138604
+            },
+            {
+                "node_id": "11800703825",
+                "distance_meters": 58.177234335661126
+            },
+            {
+                "node_id": "11800703826",
+                "distance_meters": 62.80574795861017
+            },
+            {
+                "node_id": "12809462426",
+                "distance_meters": 66.64631820567375
+            }
+        ]
+    },
+    {
+        "point_index": 90,
+        "target_x": 1.0,
+        "target_y": 0.4356020942408377,
+        "target_latitude": -6.915758043036649,
+        "target_longitude": 107.6326835,
+        "candidates": [
+            {
+                "node_id": "9774208899",
+                "distance_meters": 38.390133295913046
+            },
+            {
+                "node_id": "5392237760",
+                "distance_meters": 43.77520912722372
+            },
+            {
+                "node_id": "4155603617",
+                "distance_meters": 45.47576224957284
+            },
+            {
+                "node_id": "1849960107",
+                "distance_meters": 51.28281430530363
+            },
+            {
+                "node_id": "5391666415",
+                "distance_meters": 81.11505737428209
+            }
+        ]
+    },
+    {
+        "point_index": 91,
+        "target_x": 0.995995995995996,
+        "target_y": 0.4167539267015707,
+        "target_latitude": -6.915249753193717,
+        "target_longitude": 107.63257476086086,
+        "candidates": [
+            {
+                "node_id": "9774208899",
+                "distance_meters": 63.12398201369215
+            },
+            {
+                "node_id": "5392237760",
+                "distance_meters": 67.72018295354638
+            },
+            {
+                "node_id": "11080095042",
+                "distance_meters": 69.49091700731165
+            },
+            {
+                "node_id": "5391666415",
+                "distance_meters": 72.22293483538323
+            },
+            {
+                "node_id": "11380090395",
+                "distance_meters": 78.13879062171155
+            }
+        ]
+    },
+    {
+        "point_index": 92,
+        "target_x": 0.991991991991992,
+        "target_y": 0.4041884816753927,
+        "target_latitude": -6.91491089329843,
+        "target_longitude": 107.63246602172173,
+        "candidates": [
+            {
+                "node_id": "11080095042",
+                "distance_meters": 39.024578796096364
+            },
+            {
+                "node_id": "11380090395",
+                "distance_meters": 44.76352396810842
+            },
+            {
+                "node_id": "2520649251",
+                "distance_meters": 45.415731350372816
+            },
+            {
+                "node_id": "11801604365",
+                "distance_meters": 45.51133742386747
+            },
+            {
+                "node_id": "5392237768",
+                "distance_meters": 51.74426002411802
+            }
+        ]
+    },
+    {
+        "point_index": 93,
+        "target_x": 0.987987987987988,
+        "target_y": 0.39267015706806285,
+        "target_latitude": -6.914600271727749,
+        "target_longitude": 107.63235728258257,
+        "candidates": [
+            {
+                "node_id": "2520649251",
+                "distance_meters": 10.031664038239253
+            },
+            {
+                "node_id": "11380090395",
+                "distance_meters": 30.582490066276616
+            },
+            {
+                "node_id": "11801604365",
+                "distance_meters": 31.44902585834527
+            },
+            {
+                "node_id": "10803921817",
+                "distance_meters": 31.60907555566236
+            },
+            {
+                "node_id": "5392237768",
+                "distance_meters": 31.774906856892557
+            }
+        ]
+    },
+    {
+        "point_index": 94,
+        "target_x": 0.983983983983984,
+        "target_y": 0.38219895287958117,
+        "target_latitude": -6.914317888481675,
+        "target_longitude": 107.63224854344344,
+        "candidates": [
+            {
+                "node_id": "2520649251",
+                "distance_meters": 25.40875443222153
+            },
+            {
+                "node_id": "10803921817",
+                "distance_meters": 35.57151429455085
+            },
+            {
+                "node_id": "5392237768",
+                "distance_meters": 42.08188619910277
+            },
+            {
+                "node_id": "11380090395",
+                "distance_meters": 47.428913152537895
+            },
+            {
+                "node_id": "11801604365",
+                "distance_meters": 49.16947294984533
+            }
+        ]
+    },
+    {
+        "point_index": 95,
+        "target_x": 0.977977977977978,
+        "target_y": 0.3706806282722513,
+        "target_latitude": -6.914007266910995,
+        "target_longitude": 107.63208543473473,
+        "candidates": [
+            {
+                "node_id": "1849960303",
+                "distance_meters": 24.2197545607594
+            },
+            {
+                "node_id": "2520649251",
+                "distance_meters": 63.60741596557027
+            },
+            {
+                "node_id": "10803921817",
+                "distance_meters": 68.18046428268569
+            },
+            {
+                "node_id": "1849972052",
+                "distance_meters": 68.79667728989023
+            },
+            {
+                "node_id": "5392237768",
+                "distance_meters": 72.0010263790508
+            }
+        ]
+    },
+    {
+        "point_index": 96,
+        "target_x": 0.972972972972973,
+        "target_y": 0.3612565445026178,
+        "target_latitude": -6.913753121989529,
+        "target_longitude": 107.63194951081081,
+        "candidates": [
+            {
+                "node_id": "1849960303",
+                "distance_meters": 13.329233797627397
+            },
+            {
+                "node_id": "1849960640",
+                "distance_meters": 64.8633479905457
+            },
+            {
+                "node_id": "1849972052",
+                "distance_meters": 66.06430390640234
+            },
+            {
+                "node_id": "1849907121",
+                "distance_meters": 88.34443125172471
+            },
+            {
+                "node_id": "1849907106",
+                "distance_meters": 90.92646503297266
+            }
+        ]
+    },
+    {
+        "point_index": 97,
+        "target_x": 0.965965965965966,
+        "target_y": 0.34973821989528797,
+        "target_latitude": -6.9134425004188484,
+        "target_longitude": 107.63175921731731,
+        "candidates": [
+            {
+                "node_id": "1849960640",
+                "distance_meters": 25.02992702786159
+            },
+            {
+                "node_id": "1849960303",
+                "distance_meters": 50.43629035567586
+            },
+            {
+                "node_id": "1849907121",
+                "distance_meters": 61.1811129847961
+            },
+            {
+                "node_id": "1849907106",
+                "distance_meters": 70.66599342758026
+            },
+            {
+                "node_id": "1849972052",
+                "distance_meters": 80.7319937883761
+            }
+        ]
+    },
+    {
+        "point_index": 98,
+        "target_x": 0.954954954954955,
+        "target_y": 0.33403141361256544,
+        "target_latitude": -6.913018925549738,
+        "target_longitude": 107.63146018468468,
+        "candidates": [
+            {
+                "node_id": "1849960640",
+                "distance_meters": 33.46370840519416
+            },
+            {
+                "node_id": "1849907121",
+                "distance_meters": 63.26481629099229
+            },
+            {
+                "node_id": "1849907106",
+                "distance_meters": 73.95107487844155
+            },
+            {
+                "node_id": "1849960391",
+                "distance_meters": 89.89012886919085
+            },
+            {
+                "node_id": "1849960303",
+                "distance_meters": 107.04344946583983
+            }
+        ]
+    },
+    {
+        "point_index": 99,
+        "target_x": 0.9179179179179179,
+        "target_y": 0.2973821989528796,
+        "target_latitude": -6.912030584188482,
+        "target_longitude": 107.63045434764764,
+        "candidates": [
+            {
+                "node_id": "11367059256",
+                "distance_meters": 22.635531064027074
+            },
+            {
+                "node_id": "5391666825",
+                "distance_meters": 23.554029418470535
+            },
+            {
+                "node_id": "1849907088",
+                "distance_meters": 27.07812694500513
+            },
+            {
+                "node_id": "1849907139",
+                "distance_meters": 44.58803920313045
+            },
+            {
+                "node_id": "1849907078",
+                "distance_meters": 83.49058935548015
+            }
+        ]
+    },
+    {
+        "point_index": 100,
+        "target_x": 0.9049049049049049,
+        "target_y": 0.2879581151832461,
+        "target_latitude": -6.911776439267016,
+        "target_longitude": 107.63010094544545,
+        "candidates": [
+            {
+                "node_id": "5391666825",
+                "distance_meters": 25.36197331351941
+            },
+            {
+                "node_id": "11367059256",
+                "distance_meters": 25.544246596074338
+            },
+            {
+                "node_id": "1849907088",
+                "distance_meters": 36.92995182757046
+            },
+            {
+                "node_id": "1849907139",
+                "distance_meters": 43.007006041080245
+            },
+            {
+                "node_id": "1849907078",
+                "distance_meters": 79.33951359758258
+            }
+        ]
+    },
+    {
+        "point_index": 101,
+        "target_x": 0.8948948948948949,
+        "target_y": 0.28167539267015707,
+        "target_latitude": -6.911607009319372,
+        "target_longitude": 107.6298290975976,
+        "candidates": [
+            {
+                "node_id": "5391666825",
+                "distance_meters": 60.38785443019269
+            },
+            {
+                "node_id": "11367059256",
+                "distance_meters": 60.92396777094035
+            },
+            {
+                "node_id": "1849907075",
+                "distance_meters": 67.14615705719497
+            },
+            {
+                "node_id": "1849907139",
+                "distance_meters": 67.34112304003942
+            },
+            {
+                "node_id": "1849907088",
+                "distance_meters": 69.87120641907698
+            }
+        ]
+    },
+    {
+        "point_index": 102,
+        "target_x": 0.8868868868868869,
+        "target_y": 0.2774869109947644,
+        "target_latitude": -6.911494056020943,
+        "target_longitude": 107.62961161931932,
+        "candidates": [
+            {
+                "node_id": "1849907075",
+                "distance_meters": 63.33146184252167
+            },
+            {
+                "node_id": "11367059253",
+                "distance_meters": 75.47278824195907
+            },
+            {
+                "node_id": "3030542196",
+                "distance_meters": 80.40963663442348
+            },
+            {
+                "node_id": "1849907155",
+                "distance_meters": 83.31527800264105
+            },
+            {
+                "node_id": "5391666825",
+                "distance_meters": 87.1909481246464
+            }
+        ]
+    },
+    {
+        "point_index": 103,
+        "target_x": 0.8768768768768769,
+        "target_y": 0.27225130890052357,
+        "target_latitude": -6.911352864397906,
+        "target_longitude": 107.62933977147146,
+        "candidates": [
+            {
+                "node_id": "11367059253",
+                "distance_meters": 48.50783974214964
+            },
+            {
+                "node_id": "3030542196",
+                "distance_meters": 55.259384139550846
+            },
+            {
+                "node_id": "11783608656",
+                "distance_meters": 73.32905922562638
+            },
+            {
+                "node_id": "1849907075",
+                "distance_meters": 73.84638159742747
+            },
+            {
+                "node_id": "11783608657",
+                "distance_meters": 89.433830153169
+            }
+        ]
+    },
+    {
+        "point_index": 104,
+        "target_x": 0.8668668668668669,
+        "target_y": 0.2680628272251309,
+        "target_latitude": -6.911239911099477,
+        "target_longitude": 107.62906792362362,
+        "candidates": [
+            {
+                "node_id": "11367059253",
+                "distance_meters": 33.297880648237445
+            },
+            {
+                "node_id": "3030542196",
+                "distance_meters": 41.222552779317745
+            },
+            {
+                "node_id": "11783608656",
+                "distance_meters": 60.24996387418011
+            },
+            {
+                "node_id": "11783608657",
+                "distance_meters": 79.39760536147809
+            },
+            {
+                "node_id": "1849907111",
+                "distance_meters": 85.4368351226866
+            }
+        ]
+    },
+    {
+        "point_index": 105,
+        "target_x": 0.8558558558558559,
+        "target_y": 0.2638743455497382,
+        "target_latitude": -6.911126957801048,
+        "target_longitude": 107.628768890991,
+        "candidates": [
+            {
+                "node_id": "11367059253",
+                "distance_meters": 45.57856396088528
+            },
+            {
+                "node_id": "3030542196",
+                "distance_meters": 50.30395882214681
+            },
+            {
+                "node_id": "11783608656",
+                "distance_meters": 65.32542645181665
+            },
+            {
+                "node_id": "11367059254",
+                "distance_meters": 69.1523287342847
+            },
+            {
+                "node_id": "3030542193",
+                "distance_meters": 72.01379534437014
+            }
+        ]
+    },
+    {
+        "point_index": 106,
+        "target_x": 0.8408408408408409,
+        "target_y": 0.25968586387434556,
+        "target_latitude": -6.9110140045026185,
+        "target_longitude": 107.62836111921922,
+        "candidates": [
+            {
+                "node_id": "11367059254",
+                "distance_meters": 26.172078403990408
+            },
+            {
+                "node_id": "3030542193",
+                "distance_meters": 30.279014045000316
+            },
+            {
+                "node_id": "6465063687",
+                "distance_meters": 66.9984091933677
+            },
+            {
+                "node_id": "11783608659",
+                "distance_meters": 80.15520577289247
+            },
+            {
+                "node_id": "11367059253",
+                "distance_meters": 83.05998329471291
+            }
+        ]
+    },
+    {
+        "point_index": 107,
+        "target_x": 0.8168168168168168,
+        "target_y": 0.2554973821989529,
+        "target_latitude": -6.910901051204188,
+        "target_longitude": 107.62770868438439,
+        "candidates": [
+            {
+                "node_id": "12997480119",
+                "distance_meters": 47.14395270030212
+            },
+            {
+                "node_id": "3030542193",
+                "distance_meters": 52.136869822853185
+            },
+            {
+                "node_id": "11367059254",
+                "distance_meters": 53.05406200390164
+            },
+            {
+                "node_id": "11730179479",
+                "distance_meters": 58.949715072363226
+            },
+            {
+                "node_id": "11730171465",
+                "distance_meters": 61.90679770467021
+            }
+        ]
+    }
+]

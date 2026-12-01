@@ -1,0 +1,104 @@
+{
+    "configuration": {
+        "population_size": 30,
+        "elite_count": 2,
+        "generations": 10,
+        "tournament_size": 3,
+        "crossover_rate": 0.8,
+        "mutation_rate": 0.01,
+        "distance_weight": 0.05,
+        "random_seed": 42
+    },
+    "history": [
+        {
+            "generation": 0,
+            "evaluated_count": 30,
+            "best_individual_id": 0,
+            "best_fitness": 0.9379163408409856,
+            "best_shape_error": 0.016193173586619335,
+            "best_route_distance_meters": 14925.712653132567,
+            "average_fitness": 0.9254625957419607
+        },
+        {
+            "generation": 1,
+            "evaluated_count": 30,
+            "best_individual_id": 0,
+            "best_fitness": 0.9379163408409856,
+            "best_shape_error": 0.016193173586619335,
+            "best_route_distance_meters": 14925.712653132567,
+            "average_fitness": 0.9305785175718638
+        },
+        {
+            "generation": 2,
+            "evaluated_count": 30,
+            "best_individual_id": 0,
+            "best_fitness": 0.9379163408409856,
+            "best_shape_error": 0.016193173586619335,
+            "best_route_distance_meters": 14925.712653132567,
+            "average_fitness": 0.9330316526863975
+        },
+        {
+            "generation": 3,
+            "evaluated_count": 30,
+            "best_individual_id": 25,
+            "best_fitness": 0.9386804202309154,
+            "best_shape_error": 0.016170047175669174,
+            "best_route_distance_meters": 14673.543489809626,
+            "average_fitness": 0.9350479179909138
+        },
+        {
+            "generation": 4,
+            "evaluated_count": 30,
+            "best_individual_id": 24,
+            "best_fitness": 0.939255851462468,
+            "best_shape_error": 0.016167617969852107,
+            "best_route_distance_meters": 14479.438192565556,
+            "average_fitness": 0.9371249309187387
+        },
+        {
+            "generation": 5,
+            "evaluated_count": 30,
+            "best_individual_id": 10,
+            "best_fitness": 0.9395159316846411,
+            "best_shape_error": 0.016288180541328783,
+            "best_route_distance_meters": 14355.468468884947,
+            "average_fitness": 0.937599670540155
+        },
+        {
+            "generation": 6,
+            "evaluated_count": 30,
+            "best_individual_id": 0,
+            "best_fitness": 0.9395159316846411,
+            "best_shape_error": 0.016288180541328783,
+            "best_route_distance_meters": 14355.468468884947,
+            "average_fitness": 0.9383799870368711
+        },
+        {
+            "generation": 7,
+            "evaluated_count": 30,
+            "best_individual_id": 28,
+            "best_fitness": 0.9408871276635619,
+            "best_shape_error": 0.01619788343883637,
+            "best_route_distance_meters": 13919.378730864266,
+            "average_fitness": 0.9388713871696592
+        },
+        {
+            "generation": 8,
+            "evaluated_count": 30,
+            "best_individual_id": 0,
+            "best_fitness": 0.9408871276635619,
+            "best_shape_error": 0.01619788343883637,
+            "best_route_distance_meters": 13919.378730864266,
+            "average_fitness": 0.9389877885660227
+        },
+        {
+            "generation": 9,
+            "evaluated_count": 30,
+            "best_individual_id": 21,
+            "best_fitness": 0.9417310159104437,
+            "best_shape_error": 0.016285737951695668,
+            "best_route_distance_meters": 13608.847178789167,
+            "average_fitness": 0.9396182453073709
+        }
+    ]
+}
