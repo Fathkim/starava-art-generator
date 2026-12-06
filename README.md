@@ -56,9 +56,9 @@ Fitness mempertimbangkan dua komponen utama:
 
 Fungsi fitness yang digunakan:
 
-\[
+$$
 Fitness = \frac{1}{1 + ShapeError + (Weight \times DistanceRatio)}
-\]
+$$
 
 Nilai fitness yang lebih tinggi menunjukkan hasil evaluasi yang lebih baik berdasarkan kombinasi kedua komponen tersebut.
 
