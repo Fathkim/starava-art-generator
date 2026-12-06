@@ -23,10 +23,10 @@ def load_candidate_nodes():
     return candidate_data
 
 
-def generate_initial_population(candidate_data):
+def generate_initial_population(candidate_data, seed=RANDOM_SEED):
     print("\nMembuat initial population...")
 
-    random.seed(RANDOM_SEED)
+    random.seed(seed)
 
     chromosome_length = len(candidate_data)
     population = []

@@ -20,3 +20,13 @@ cache/
 
 # Editor
 .idea/
+
+# Generated Genetic Algorithm experiment outputs
+outputs/batch_ga*/
+
+# Generated web processing results
+outputs/web_results/
+
+# User uploads and generated route maps
+static/uploads/
+static/results/

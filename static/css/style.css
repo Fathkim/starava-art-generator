@@ -1,0 +1,499 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f6f2;
+    color: #17221d;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: #ffffff;
+    border-bottom: 1px solid #e7eae5;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #183c2c;
+}
+
+.nav-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #7b867d;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: min(100% - 40px, 1000px);
+    margin: 0 auto;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.eyebrow {
+    color: #52845e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    color: #193a2b;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    max-width: 570px;
+    margin: auto;
+    color: #778078;
+    font-size: 16px;
+}
+
+/* UPLOAD CARD */
+
+.upload-card {
+    max-width: 680px;
+    margin: 0 auto 55px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e8ebe5;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(30, 60, 40, 0.05);
+}
+
+.upload-card h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+    color: #193a2b;
+}
+
+.description {
+    color: #89928a;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.upload-area {
+    min-height: 180px;
+    border: 2px dashed #b8cbb9;
+    border-radius: 13px;
+    background: #f8faf6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.upload-area:hover {
+    background: #f0f5ed;
+    border-color: #52845e;
+}
+
+.upload-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e7f0e5;
+    color: #416f4b;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.upload-area strong {
+    font-size: 15px;
+    color: #294a35;
+}
+
+.upload-area span:last-child {
+    font-size: 12px;
+    color: #89928a;
+}
+
+#image {
+    display: none;
+}
+
+#file-name {
+    color: #778078;
+    font-size: 13px;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* BUTTON */
+
+.generate-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #244d35;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.generate-button:hover {
+    background: #183b28;
+    transform: translateY(-1px);
+}
+
+/* ERROR */
+
+.error-card {
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #efc5c5;
+    background: #fff2f2;
+    color: #a83232;
+}
+
+.error-card p {
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* RESULT */
+
+.result-section {
+    margin: 60px 0;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #193a2b;
+}
+
+.section-heading p:last-child {
+    color: #89928a;
+    font-size: 14px;
+}
+
+/* METRICS */
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.metric-card {
+    padding: 22px 16px;
+    background: #ffffff;
+    border: 1px solid #e8ebe5;
+    border-radius: 12px;
+}
+
+.metric-card span {
+    display: block;
+    margin-bottom: 8px;
+    color: #89928a;
+    font-size: 12px;
+}
+
+.metric-card strong {
+    font-size: 20px;
+    color: #244d35;
+    overflow-wrap: anywhere;
+}
+
+/* MAP */
+
+.map-card {
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e8ebe5;
+    border-radius: 15px;
+}
+
+.map-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.map-heading h3 {
+    color: #193a2b;
+    font-size: 19px;
+}
+
+.map-heading span {
+    color: #89928a;
+    font-size: 12px;
+}
+
+.map-card iframe {
+    width: 100%;
+    height: 550px;
+    border: none;
+    border-radius: 10px;
+}
+
+.map-card a {
+    display: inline-block;
+    margin-top: 13px;
+    color: #416f4b;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 28px 15px;
+    text-align: center;
+    border-top: 1px solid #e7eae5;
+    color: #89928a;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 18px 6%;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .upload-card {
+        padding: 24px;
+    }
+
+    .metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .map-card {
+        padding: 14px;
+    }
+
+    .map-card iframe {
+        height: 400px;
+    }
+
+    .map-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* ==========================================
+   PROGRESS INDICATOR
+========================================== */
+
+.progress-card {
+    max-width: 680px;
+    margin: 0 auto 55px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e8ebe5;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(30, 60, 40, 0.05);
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.progress-header h2 {
+    font-size: 25px;
+    color: #193a2b;
+}
+
+.processing-badge {
+    padding: 7px 13px;
+    border-radius: 30px;
+    background: #e8f2e9;
+    color: #416f4b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.progress-message {
+    margin-bottom: 18px;
+    color: #778078;
+    font-size: 14px;
+}
+
+.progress-percentage {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.progress-percentage strong {
+    font-size: 30px;
+    color: #244d35;
+}
+
+.progress-percentage span {
+    font-size: 13px;
+    color: #89928a;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e9eee8;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    border-radius: 20px;
+    background: #27834b;
+    transition: width 0.4s ease;
+}
+
+.progress-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+    padding: 18px 0;
+    border-top: 1px solid #e8ebe5;
+    border-bottom: 1px solid #e8ebe5;
+}
+
+.progress-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.progress-details span {
+    font-size: 11px;
+    color: #89928a;
+}
+
+.progress-details strong {
+    font-size: 14px;
+    color: #244d35;
+}
+
+.progress-note {
+    margin-top: 20px;
+    color: #89928a;
+    font-size: 12px;
+}
+
+.progress-error {
+    margin-top: 15px;
+    color: #b83232;
+    font-size: 13px;
+}
+
+.result-image-card {
+    margin-bottom: 25px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e8ebe5;
+    border-radius: 15px;
+}
+
+.result-image-card h3 {
+    margin-bottom: 15px;
+    color: #193a2b;
+}
+
+.result-image {
+    display: block;
+    max-width: 260px;
+    max-height: 260px;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+
+    .progress-card {
+        padding: 24px;
+    }
+
+    .progress-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .progress-details {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.map-card a.download-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 13px 22px;
+
+    background: #244d35;
+    color: #ffffff;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.map-card a.download-button:hover {
+    background: #183b28;
+    transform: translateY(-2px);
+}

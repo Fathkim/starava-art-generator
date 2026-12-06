@@ -1,30 +1,43 @@
 # Starava Art Generator
 
-Starava Art Generator adalah proyek berbasis Python yang menggunakan **Genetic Algorithm (GA)** untuk menghasilkan rute lari berdasarkan bentuk gambar yang dimasukkan pengguna.
+Starava Art Generator adalah aplikasi berbasis Python yang menggunakan **Genetic Algorithm (GA)** untuk mengubah gambar silhouette menjadi rute lari pada jaringan jalan nyata.
 
-Rute yang dihasilkan disesuaikan dengan jaringan jalan di dunia nyata menggunakan data OpenStreetMap.
+Aplikasi ini memproses gambar yang diunggah pengguna, mengekstraksi bentuk silhouette, memetakannya ke jaringan jalan OpenStreetMap, kemudian mengoptimalkan rute menggunakan Genetic Algorithm.
 
-Tujuan proyek ini adalah menghasilkan rute lari yang menyerupai bentuk silhouette gambar dengan mempertimbangkan kemiripan bentuk dan panjang rute.
+Hasil optimasi ditampilkan dalam bentuk peta interaktif dan dapat diunduh dalam format GPX.
 
-## Gambaran Umum Proyek
+## Fitur Utama
 
-Sistem memproses gambar silhouette, mengambil titik-titik kontur, memetakan titik tersebut ke jaringan jalan, kemudian menggunakan Genetic Algorithm untuk mengoptimalkan rute.
-
-## Fitur
-
-- Pengolahan gambar dan ekstraksi kontur silhouette.
-- Normalisasi titik-titik silhouette.
-- Pengambilan jaringan jalan menggunakan OpenStreetMap.
-- Pemetaan titik target ke kandidat node jalan.
-- Pembuatan rute menggunakan algoritma Shortest Path.
+- Upload gambar silhouette berformat PNG, JPG, dan JPEG.
+- Batas ukuran file upload maksimal 8 MB.
+- Ekstraksi dan normalisasi titik kontur gambar menggunakan OpenCV.
+- Pemetaan titik silhouette ke jaringan jalan OpenStreetMap.
+- Pembuatan baseline route menggunakan Shortest Path.
 - Optimasi rute menggunakan Genetic Algorithm.
-- Evaluasi fitness menggunakan Symmetric Chamfer Distance dan panjang rute.
-- Visualisasi rute terbaik pada peta interaktif.
-- Pemrosesan awal dataset silhouette secara batch.
+- Evaluasi fitness berdasarkan kemiripan bentuk dan panjang rute.
+- Progress pemrosesan Genetic Algorithm secara real-time.
+- Visualisasi rute pada peta interaktif menggunakan Folium.
+- Download hasil rute dalam format GPX.
+- Eksperimen batch menggunakan 100 gambar silhouette.
+
+## Cara Kerja Sistem
+
+Sistem memiliki tahapan pemrosesan sebagai berikut:
+
+1. Pengguna mengunggah gambar silhouette.
+2. Sistem melakukan preprocessing dan ekstraksi kontur gambar.
+3. Titik kontur dinormalisasi menjadi 100 titik.
+4. Titik target dipetakan ke kandidat node pada jaringan jalan.
+5. Sistem menghasilkan baseline route.
+6. Genetic Algorithm membentuk populasi awal dan melakukan optimasi.
+7. Setiap individu dievaluasi berdasarkan fitness.
+8. Proses seleksi, crossover, mutation, dan elitism dilakukan selama beberapa generasi.
+9. Sistem menyimpan rute terbaik dan menampilkannya pada peta interaktif.
+10. Pengguna dapat mengunduh rute dalam format GPX.
 
 ## Genetic Algorithm
 
-Genetic Algorithm dalam proyek ini terdiri dari beberapa tahapan:
+Genetic Algorithm yang digunakan terdiri dari beberapa tahapan:
 
 1. Initial Population Generation
 2. Fitness Evaluation
@@ -34,57 +47,125 @@ Genetic Algorithm dalam proyek ini terdiri dari beberapa tahapan:
 6. Elitism
 7. Generation Tracking
 
-Fungsi fitness mempertimbangkan dua komponen utama:
+### Fitness Function
 
-- **Shape Error:** Mengukur perbedaan bentuk antara silhouette target dan rute yang dihasilkan.
+Fitness mempertimbangkan dua komponen utama:
+
+- **Shape Error:** Mengukur perbedaan bentuk antara silhouette target dan rute yang dihasilkan menggunakan Symmetric Chamfer Distance.
 - **Distance Ratio:** Membandingkan panjang rute hasil optimasi dengan panjang baseline route.
 
-Optimasi bertujuan menghasilkan rute dengan kemiripan bentuk yang baik dan jarak yang lebih pendek.
+Fungsi fitness yang digunakan:
+
+\[
+Fitness = \frac{1}{1 + ShapeError + (Weight \times DistanceRatio)}
+\]
+
+Nilai fitness yang lebih tinggi menunjukkan hasil evaluasi yang lebih baik berdasarkan kombinasi kedua komponen tersebut.
+
+Konfigurasi bobot utama yang digunakan dalam eksperimen adalah `0.02`.
 
 ## Dataset
 
-Proyek ini menggunakan dataset yang terdiri dari 100 gambar silhouette yang dibagi menjadi lima kategori:
+Dataset yang digunakan terdiri dari 100 gambar silhouette yang dibagi menjadi lima kategori:
 
-- Animals
-- Vehicles
-- Nature
-- Objects
-- Symbols
+| Kategori | Jumlah |
+|---|---:|
+| Animals | 25 |
+| Vehicles | 20 |
+| Nature | 20 |
+| Objects | 20 |
+| Symbols | 15 |
+| **Total** | **100** |
 
-Dataset digunakan untuk pengolahan gambar, ekstraksi kontur, dan eksperimen pemrosesan data secara batch.
+Setiap gambar diproses menjadi 100 titik kontur yang digunakan sebagai target optimasi.
+
+Dataset digunakan untuk eksperimen batch Genetic Algorithm, sedangkan aplikasi web juga memungkinkan pengguna mengunggah gambar silhouette sendiri di luar dataset tersebut.
+
+## Hasil Eksperimen
+
+Eksperimen utama dilakukan terhadap 100 gambar silhouette menggunakan konfigurasi berikut:
+
+| Parameter | Nilai |
+|---|---:|
+| Population Size | 30 |
+| Generations | 100 |
+| Elite Count | 2 |
+| Crossover Rate | 0.8 |
+| Mutation Rate | 0.01 |
+| Tournament Size | 3 |
+| Distance Weight | 0.02 |
+| Random Seed | 42 |
+
+### Hasil Rata-rata
+
+| Parameter | Hasil |
+|---|---:|
+| Average Best Fitness | 0.970433 |
+| Average Shape Error | 0.015952 |
+| Average Baseline Distance | 16.66 km |
+| Average Optimized Distance | 12.04 km |
+| Average Distance Reduction | 27.71% |
+
+Hasil eksperimen menunjukkan bahwa Genetic Algorithm berhasil mengurangi panjang rute rata-rata sebesar 27.71% dibandingkan baseline route.
+
+Nilai tersebut merupakan rata-rata dari 100 sampel, bukan hasil dari satu gambar.
+
+### Konfigurasi Aplikasi Web
+
+Untuk menjaga waktu pemrosesan saat pengguna mengunggah gambar, aplikasi web menggunakan 30 generasi Genetic Algorithm.
+
+Konfigurasi ini berbeda dari eksperimen batch utama yang menggunakan 100 generasi.
 
 ## Teknologi yang Digunakan
 
-- Python
-- NumPy
-- OpenCV
-- Matplotlib
-- OSMnx
-- NetworkX
-- Scikit-learn
-- Folium
-- OpenStreetMap
+- **Python** — Bahasa pemrograman utama.
+- **Flask** — Framework aplikasi web.
+- **NumPy** — Operasi numerik dan pengolahan array.
+- **OpenCV** — Image processing dan ekstraksi kontur.
+- **Matplotlib** — Visualisasi hasil eksperimen.
+- **OSMnx** — Pengolahan jaringan jalan OpenStreetMap.
+- **NetworkX** — Analisis graph dan shortest path.
+- **Scikit-learn** — Perhitungan jarak dan pemrosesan data.
+- **Folium** — Visualisasi peta interaktif.
+- **OpenStreetMap** — Sumber data jaringan jalan.
 
 ## Struktur Proyek
 
 ```text
 starava-art-generator/
 ├── dataset/
+│   ├── raw/
+│   ├── silhouettes/
+│   └── processed/
 ├── image/
 ├── outputs/
+│   └── road_network.graphml
 ├── src/
+│   ├── batch_ga_runner.py
+│   ├── image_processing.py
+│   ├── fitness_evaluator.py
+│   ├── initial_population.py
+│   ├── route_generator.py
+│   └── ...
+├── static/
+│   └── css/
+│       └── style.css
+├── templates/
+│   └── index.html
+├── app.py
 ├── requirements.txt
-├── dataset_files.txt
 ├── .gitignore
 └── README.md
 ```
+
+Beberapa folder di `outputs/` dan `static/` dibuat otomatis ketika aplikasi atau eksperimen dijalankan, sehingga tidak seluruh hasil pemrosesan disimpan di repository.
 
 ## Instalasi
 
 Clone repository:
 
 ```bash
-git clone https://github.com/USERNAME/starava-art-generator.git
+git clone https://github.com/Fathkim/starava-art-generator.git
 cd starava-art-generator
 ```
 
@@ -94,7 +175,7 @@ Buat virtual environment:
 python3 -m venv .venv
 ```
 
-Aktifkan virtual environment:
+Aktifkan virtual environment.
 
 **macOS / Linux**
 
@@ -102,74 +183,79 @@ Aktifkan virtual environment:
 source .venv/bin/activate
 ```
 
-Instal seluruh library yang dibutuhkan:
+Instal seluruh dependency:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Menjalankan Program
-
-Untuk menjalankan Genetic Algorithm:
-
-```bash
-python src/ga_runner.py
-```
-
-Untuk menampilkan rute terbaik pada peta:
-
-```bash
-python src/visualize_best_route.py
-```
-
-Hasil visualisasi akan disimpan di:
+Pastikan file jaringan jalan berikut tersedia:
 
 ```text
-outputs/ga_best_route_map.html
+outputs/road_network.graphml
 ```
 
-Buka file tersebut menggunakan browser untuk melihat rute hasil optimasi.
+File tersebut merupakan jaringan jalan yang digunakan aplikasi untuk menghasilkan rute.
 
-## Status Pengembangan
+## Menjalankan Aplikasi Web
 
-Fitur yang telah dikembangkan:
+Jalankan aplikasi Flask:
 
-- Pengolahan gambar silhouette.
-- Pemrosesan awal dataset 100 gambar.
-- Pengolahan jaringan jalan.
-- Pembuatan kandidat node jalan.
-- Pembuatan baseline route.
-- Implementasi Genetic Algorithm.
-- Evaluasi fitness.
-- Optimasi rute secara multi-generasi.
-- Penyimpanan hasil optimasi.
-- Visualisasi rute terbaik menggunakan peta interaktif.
+```bash
+python app.py
+```
 
-Proyek ini masih dalam tahap pengembangan. Pengujian Genetic Algorithm terhadap seluruh dataset dan pengembangan aplikasi web merupakan bagian dari tahap berikutnya.
+Buka browser dan akses:
 
-## Hasil Eksperimen
+```text
+http://127.0.0.1:5000
+```
 
-Pada pengujian awal, Genetic Algorithm berhasil dijalankan dengan konfigurasi:
+Pilih gambar silhouette, kemudian tekan tombol **Generate Running Route**.
 
-| Parameter | Nilai |
-|---|---:|
-| Population Size | 30 |
-| Generations | 10 |
-| Elite Count | 2 |
-| Crossover Rate | 0.8 |
-| Mutation Rate | 0.01 |
-| Tournament Size | 3 |
+Sistem akan melakukan preprocessing gambar dan menjalankan Genetic Algorithm. Progress pemrosesan serta hasil evaluasi akan ditampilkan pada halaman aplikasi.
 
-Hasil terbaik dari pengujian awal:
+Setelah selesai, pengguna dapat melihat rute pada peta interaktif dan mengunduh hasilnya dalam format GPX.
 
-| Parameter | Hasil |
-|---|---:|
-| Best Fitness | 0.941731 |
-| Shape Error | 0.016286 |
-| Route Distance | 13.61 km |
-| Generation Found | 9 |
+## Menjalankan Eksperimen Batch
 
-Hasil eksperimen tersimpan di folder `outputs/`.
+Untuk menjalankan eksperimen Genetic Algorithm terhadap dataset:
+
+```bash
+python src/batch_ga_runner.py
+```
+
+Eksperimen ini menggunakan dataset yang sudah diproses dan menghasilkan evaluasi untuk 100 gambar silhouette.
+
+Hasil eksperimen disimpan di folder:
+
+```text
+outputs/batch_ga_weight_002/
+```
+
+Folder tersebut berisi hasil optimasi, riwayat generasi, ringkasan hasil batch, dan visualisasi sampel.
+
+## Pengujian Aplikasi
+
+Pengujian aplikasi mencakup:
+
+- Pengujian upload gambar dengan format yang didukung.
+- Pengujian penolakan format file yang tidak didukung.
+- Pengujian batas ukuran upload maksimal 8 MB.
+- Pengujian file gambar yang rusak atau tidak dapat dibaca.
+- Pengujian gambar kosong tanpa kontur silhouette.
+- Pengujian pemrosesan Genetic Algorithm.
+- Pengujian visualisasi rute pada peta.
+- Pengujian download dan pembacaan file GPX.
+
+Pengujian validasi format, ukuran, gambar rusak, dan gambar tanpa kontur telah berhasil dilakukan.
+
+## Batasan Sistem
+
+- Jaringan jalan yang digunakan saat ini merupakan jaringan yang sudah disiapkan sebelumnya untuk wilayah Bandung.
+- Rute hanya dapat dibentuk melalui jaringan jalan yang tersedia dalam graph.
+- Hasil rute merupakan pendekatan bentuk silhouette menggunakan jaringan jalan nyata, sehingga tidak selalu identik dengan gambar target.
+- Aplikasi belum menggunakan lokasi GPS pengguna secara langsung.
 
 ---
 

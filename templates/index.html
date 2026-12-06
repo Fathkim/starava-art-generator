@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Starava Art Generator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body data-job-id="{{ job_id|default('', true) }}">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">STARAVA</div>
+        <div class="nav-label">ART GENERATOR</div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- HERO -->
+        <section class="hero">
+            <p class="eyebrow">RUN YOUR OWN ART</p>
+
+            <h1>
+                Turn Your Silhouette<br>
+                Into a Running Route.
+            </h1>
+
+            <p class="subtitle">
+                Upload your silhouette and let Genetic Algorithm
+                transform it into a real-world running route.
+            </p>
+        </section>
+
+
+        <!-- UPLOAD FORM -->
+        {% if not processing %}
+
+        <section class="upload-card">
+
+            <h2>Generate Your Route</h2>
+
+            <p class="description">
+                Choose a silhouette image to get started.
+            </p>
+
+            <form action="/generate"
+                  method="POST"
+                  enctype="multipart/form-data">
+
+                <label class="upload-area" for="image">
+
+                    <span class="upload-icon">↑</span>
+
+                    <strong>Choose an image</strong>
+
+                    <span>
+                        PNG, JPG, or JPEG · Maximum 8 MB
+                    </span>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="image"
+                    name="image"
+                    accept=".png,.jpg,.jpeg"
+                    required
+                >
+
+                <p id="file-name">No image selected</p>
+
+                <button type="submit" class="generate-button">
+                    Generate Running Route
+                </button>
+
+            </form>
+
+        </section>
+
+        {% endif %}
+
+
+        <!-- ERROR MESSAGE -->
+        {% if error %}
+
+        <section class="error-card">
+            <strong>Something went wrong</strong>
+            <p>{{ error }}</p>
+        </section>
+
+        {% endif %}
+
+
+        <!-- PROCESSING PROGRESS -->
+        {% if processing %}
+
+        <section class="progress-card">
+
+            <div class="progress-header">
+                <div>
+                    <p class="eyebrow">PROCESSING YOUR SILHOUETTE</p>
+                    <h2>Generating Your Route</h2>
+                </div>
+
+                <span class="processing-badge">
+                    Processing
+                </span>
+            </div>
+
+            <p class="progress-message" id="progress-message">
+                Preparing your image...
+            </p>
+
+            <div class="progress-percentage">
+                <strong id="progress-percent">0%</strong>
+
+                <span id="generation-count">
+                    Generation 0 / 30
+                </span>
+            </div>
+
+            <div class="progress-track">
+                <div
+                    class="progress-fill"
+                    id="progress-fill"
+                    style="width: 0%;">
+                </div>
+            </div>
+
+            <div class="progress-details">
+
+                <div>
+                    <span>Best Fitness</span>
+                    <strong id="progress-fitness">-</strong>
+                </div>
+
+                <div>
+                    <span>Shape Error</span>
+                    <strong id="progress-shape">-</strong>
+                </div>
+
+                <div>
+                    <span>Route Distance</span>
+                    <strong id="progress-distance">-</strong>
+                </div>
+
+            </div>
+
+            <p class="progress-note">
+                Please keep this page open while your route is being generated.
+            </p>
+
+            <div id="progress-error" class="progress-error"></div>
+
+        </section>
+
+        {% endif %}
+
+
+        <!-- RESULT -->
+        {% if result %}
+
+        <section class="result-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">YOUR RESULT</p>
+
+                <h2>Route Generated Successfully</h2>
+
+                <p>{{ result.image_name }}</p>
+
+            </div>
+
+
+            <!-- UPLOADED IMAGE -->
+            <div class="result-image-card">
+
+                <h3>Uploaded Silhouette</h3>
+
+                <img
+                    src="{{ result.image_url }}"
+                    alt="Uploaded silhouette"
+                    class="result-image"
+                >
+
+            </div>
+
+
+            <!-- METRICS -->
+            <div class="metrics">
+
+                <div class="metric-card">
+                    <span>Route Distance</span>
+
+                    <strong>
+                        {{ "%.2f"|format(result.distance_km) }} km
+                    </strong>
+                </div>
+
+                <div class="metric-card">
+                    <span>Best Fitness</span>
+
+                    <strong>
+                        {{ "%.6f"|format(result.fitness) }}
+                    </strong>
+                </div>
+
+                <div class="metric-card">
+                    <span>Shape Error</span>
+
+                    <strong>
+                        {{ "%.6f"|format(result.shape_error) }}
+                    </strong>
+                </div>
+
+                <div class="metric-card">
+                    <span>Generation Found</span>
+
+                    <strong>
+                        {{ result.generation_found }}
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <!-- MAP -->
+            <div class="map-card">
+
+                <div class="map-heading">
+
+                    <h3>Your Running Route</h3>
+
+                    <span>Bandung, Indonesia</span>
+
+                </div>
+
+                <iframe
+                    src="{{ result.map_url }}"
+                    title="Generated Running Route"
+                    loading="lazy">
+                </iframe>
+
+                <a href="{{ result.map_url }}" target="_blank">
+                    Open full map ↗
+                </a>
+                <a
+                    href="{{ url_for('download_gpx', job_id=result.job_id) }}"
+                    class="download-button">
+                    Download GPX Route ↓
+                </a>
+
+            </div>
+
+        </section>
+
+        {% endif %}
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>STARAVA ART GENERATOR · Powered by Genetic Algorithm</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // =====================================
+        // FILE UPLOAD DISPLAY
+        // =====================================
+
+        const imageInput = document.getElementById("image");
+        const fileName = document.getElementById("file-name");
+
+        if (imageInput && fileName) {
+
+            imageInput.addEventListener("change", function () {
+
+                fileName.textContent = this.files.length
+                    ? this.files[0].name
+                    : "No image selected";
+
+            });
+
+        }
+
+
+        // =====================================
+        // PROGRESS POLLING
+        // =====================================
+
+        const jobId = document.body.dataset.jobId || null;
+
+        async function checkProgress() {
+
+            if (!jobId) {
+                return;
+            }
+
+            try {
+
+                const response = await fetch(
+                    `/progress/${encodeURIComponent(jobId)}`
+                );
+
+                if (!response.ok) {
+                    throw new Error("Unable to retrieve progress.");
+                }
+
+                const data = await response.json();
+
+
+                // Update percentage
+                const percent = data.progress || 0;
+
+                document.getElementById(
+                    "progress-percent"
+                ).textContent = percent + "%";
+
+                document.getElementById(
+                    "progress-fill"
+                ).style.width = percent + "%";
+
+
+                // Update message
+                document.getElementById(
+                    "progress-message"
+                ).textContent = data.message || "Processing...";
+
+
+                // Update generation
+                const current = data.current_generation || 0;
+                const total = data.total_generations || 30;
+
+                document.getElementById(
+                    "generation-count"
+                ).textContent =
+                    `Generation ${current} / ${total}`;
+
+
+                // Update metrics
+                if (data.metrics) {
+
+                    document.getElementById(
+                        "progress-fitness"
+                    ).textContent =
+                        data.metrics.best_fitness?.toFixed(6) || "-";
+
+                    document.getElementById(
+                        "progress-shape"
+                    ).textContent =
+                        data.metrics.shape_error?.toFixed(6) || "-";
+
+                    document.getElementById(
+                        "progress-distance"
+                    ).textContent =
+                        data.metrics.distance_km !== undefined
+                            ? data.metrics.distance_km.toFixed(2) + " km"
+                            : "-";
+
+                }
+
+
+                // Job completed
+                if (data.status === "completed") {
+
+                    document.getElementById(
+                        "progress-message"
+                    ).textContent =
+                        "Route generated successfully!";
+
+                    document.getElementById(
+                        "progress-percent"
+                    ).textContent = "100%";
+
+                    document.getElementById(
+                        "progress-fill"
+                    ).style.width = "100%";
+
+                    window.location.href = `/result/${encodeURIComponent(jobId)}`;
+
+                    return;
+                }
+
+
+                // Job failed
+                if (data.status === "failed") {
+
+                    document.getElementById(
+                        "progress-error"
+                    ).textContent =
+                        data.error || "Route generation failed.";
+
+                    document.getElementById(
+                        "progress-message"
+                    ).textContent =
+                        "Processing failed.";
+
+                    return;
+                }
+
+                // Continue polling
+                setTimeout(checkProgress, 1000);
+
+            } catch (error) {
+
+                console.error(error);
+
+                document.getElementById(
+                    "progress-error"
+                ).textContent =
+                    "Connection interrupted. Retrying...";
+
+                setTimeout(checkProgress, 2000);
+
+            }
+
+        }
+
+        if (jobId) {
+            checkProgress();
+        }
+
+    </script>
+
+</body>
+</html>

@@ -108,11 +108,16 @@ def calculate_chamfer_distance(target_points, route_points):
     return float(chamfer_distance)
 
 
-def calculate_fitness(shape_error, route_distance, baseline_distance):
+def calculate_fitness(
+    shape_error,
+    route_distance,
+    baseline_distance,
+    distance_weight=DISTANCE_WEIGHT
+):
     distance_ratio = route_distance / baseline_distance
 
     fitness = 1 / (
-        1 + shape_error + DISTANCE_WEIGHT * distance_ratio
+        1 + shape_error + distance_weight * distance_ratio
     )
 
     return fitness, distance_ratio
@@ -123,7 +128,8 @@ def evaluate_population(
     target_points,
     routes_data,
     baseline_distance,
-    verbose=True
+    verbose=True,
+    distance_weight=DISTANCE_WEIGHT
 ):
     if isinstance(routes_data, dict):
         routes = routes_data["routes"]
@@ -163,10 +169,11 @@ def evaluate_population(
         )
 
         fitness, distance_ratio = calculate_fitness(
-            shape_error,
-            route_distance,
-            baseline_distance
-        )
+        shape_error,
+        route_distance,
+        baseline_distance,
+        distance_weight
+    )
 
         evaluated_individuals.append({
             "individual_id": individual_id,
